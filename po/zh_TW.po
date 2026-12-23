@@ -1,6 +1,7 @@
 # Chinese/Traditional translation of liferea.
 # Copyright (C) 2004, 2005
 # This file is distributed under the same license as the liferea package.
+# Peter Dave Hello <hsu@peterdavehello.org>, 2026.
 # Jim Huang <jserv@kaffe.org>, 2005.
 # Rex Tsai <chihchun@users.sourceforge.net>, 2004.
 #
@@ -9,45 +10,44 @@ msgstr ""
 "Project-Id-Version: liferea\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-04-26 21:53+0200\n"
-"PO-Revision-Date: 2005-12-11 13:22+0800\n"
-"Last-Translator: Jim Huang <jserv@kaffe.org>\n"
+"PO-Revision-Date: 2026-12-13 05:38+0800\n"
+"Last-Translator: Peter Dave Hello <hsu@peterdavehello.org>\n"
 "Language-Team: Chinese/Traditional <zh-l10n@linux.org.tw>\n"
-"Language: \n"
+"Language: zh_TW\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=2; plural=0;\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
 
 #: data/net.sourceforge.liferea.desktop.in:2 src/liferea_application.c:326
 #: resources/ui/mainwindow.ui:11
 msgid "Liferea"
-msgstr ""
+msgstr "Liferea"
 
 #: data/net.sourceforge.liferea.desktop.in:3
-#, fuzzy
 msgid "Feed Reader"
-msgstr "饋流快取"
+msgstr "訂閱來源閱讀器"
 
 #: data/net.sourceforge.liferea.desktop.in:5
 msgid "Read news feeds and blogs"
-msgstr ""
+msgstr "閱讀新聞訂閱來源與部落格"
 
 #: data/net.sourceforge.liferea.desktop.in:6
 msgid "news;feed;aggregator;blog;podcast;syndication;rss;atom"
 msgstr ""
+"news;feed;aggregator;blog;podcast;syndication;rss;atom;新聞;訂閱來源;新聞彙整;部落格;Podcast"
 
 #: plugins/add-bookmark-site.ui:7
 msgid "Add Bookmark Service"
-msgstr ""
+msgstr "新增書籤服務"
 
 #: plugins/add-bookmark-site.ui:50
 msgid "Configure a custom social bookmarking site. "
-msgstr ""
+msgstr "設定自訂的社群書籤網站。 "
 
 #: plugins/add-bookmark-site.ui:75
-#, fuzzy
 msgid "Service _Name"
-msgstr "饋流名稱(_N):"
+msgstr "服務名稱(_N)"
 
 #: plugins/add-bookmark-site.ui:88 resources/ui/properties.ui:233
 msgid "_URL"
@@ -55,7 +55,7 @@ msgstr "網址(_U)"
 
 #: plugins/add-bookmark-site.ui:121
 msgid "_Apply custom bookmark site"
-msgstr ""
+msgstr "套用自訂書籤網站(_A)"
 
 #. Feed update interval hint in preference dialog.
 #: plugins/add-bookmark-site.ui:158
@@ -66,50 +66,53 @@ msgid ""
 "Example: \n"
 "https://bookmarks.org/add?u={url}&t={title}"
 msgstr ""
+"注意：網址必須包含「{url}」預留位置，也可以包含「{title}」預留位置。\n"
+"\n"
+"範例：\n"
+"https://bookmarks.org/add?u={url}&t={title}"
 
 #: plugins/getfocus.ui:13
 msgid "Configure Plugin"
-msgstr ""
+msgstr "設定外掛程式"
 
 #: plugins/getfocus.ui:26
 msgid "Save"
-msgstr ""
+msgstr "儲存"
 
 #: plugins/getfocus.ui:52
 msgid "Opacity"
-msgstr ""
+msgstr "不透明度"
 
 #: plugins/getfocus.ui:53
 msgid "Opacity:"
-msgstr ""
+msgstr "不透明度："
 
 #: plugins/libnotify.py:41
-#, fuzzy
 msgid "Feed Updates"
-msgstr "饋流快取"
+msgstr "訂閱來源更新"
 
 #: src/actions/item_actions.c:121 src/ui/item_list_view.c:1168
 #: src/ui/item_list_view.c:1183
 msgid "No item has been selected"
-msgstr "未選擇項目!"
+msgstr "尚未選取文章"
 
 #: src/actions/item_actions.c:170
-#, fuzzy, c-format
+#, c-format
 msgid "Email command failed: %s"
-msgstr "瀏覽器指令失敗: %s"
+msgstr "電子郵件指令執行失敗：%s"
 
 #: src/actions/item_actions.c:173 src/browser.c:104
 #, c-format
 msgid "Starting: \"%s\""
-msgstr "啟動: \"%s\""
+msgstr "正在啟動：「%s」"
 
 #: src/actions/node_actions.c:54 src/actions/shell_actions.c:60
 msgid "Liferea is in offline mode. No update possible."
-msgstr "Liferea 在離線模式。無法更新！"
+msgstr "Liferea 目前處於離線模式，無法更新。"
 
 #: src/actions/node_actions.c:163
 msgid "Save items to file"
-msgstr ""
+msgstr "將文章儲存至檔案"
 
 #: src/actions/node_actions.c:166 src/ui/feed_list_view.c:957
 #: src/ui/feed_list_view.c:1000 resources/ui/mark_read_dialog.ui:35
@@ -118,478 +121,421 @@ msgstr ""
 #: resources/ui/properties.ui:664 resources/ui/rename_node.ui:62
 #: resources/ui/search_folder.ui:136 resources/ui/simple_subscription.ui:81
 #: resources/ui/theoldreader_source.ui:96 resources/ui/ttrss_source.ui:116
-#, fuzzy
 msgid "_Cancel"
-msgstr "更新全部(_A)"
-
-#: src/actions/node_actions.c:168
-msgid "_Save"
-msgstr ""
+msgstr "取消(_C)"
 
 #: src/actions/node_actions.c:177
 msgid "RSS 2.0 files"
-msgstr ""
+msgstr "RSS 2.0 檔案"
 
 #: src/actions/node_actions.c:183
-#, fuzzy
 msgid "All files"
-msgstr "本地檔案(_L)"
+msgstr "所有檔案"
 
 #: src/actions/node_actions.c:188 src/ui/browser_tabs.c:88
 msgid "Untitled"
 msgstr "未命名"
 
 #: src/actions/shell_actions.c:95
-#, fuzzy
 msgid "all feeds"
-msgstr "搜尋所有饋流"
-
-#: src/actions/shell_actions.c:96
-#, fuzzy, c-format
-msgid "Mark %s as read ?"
-msgstr "全部標示為已讀(_R)"
+msgstr "所有訂閱來源"
 
 #: src/actions/shell_actions.c:100
-#, fuzzy, c-format
+#, c-format
 msgid "Are you sure you want to mark all items in %s as read ?"
-msgstr "您確定要刪除 %s 嗎 ？"
+msgstr "確定要將 %s 中的所有文章標示為已讀嗎？"
 
 #: src/actions/shell_actions.c:121
 msgid "You must select a feed to delete its items!"
-msgstr "您必須先選擇一個饋流才能刪除!"
+msgstr "請先選取訂閱來源，才能刪除其中的文章！"
 
 #: src/actions/shell_actions.c:179
 msgid "Help Topics"
-msgstr ""
+msgstr "說明主題"
 
 #: src/browser.c:84 src/browser.c:101
 #, c-format
 msgid "Browser command failed: %s"
-msgstr "瀏覽器指令失敗: %s"
+msgstr "瀏覽器指令執行失敗：%s"
 
 #: src/browser.c:169
 msgid "This item has no link specified!"
-msgstr "此項目沒有指定連結!"
-
-#. unauthorized
-#: src/comments.c:115
-#, fuzzy
-msgid "Authorization Error"
-msgstr "認證"
+msgstr "此文章未指定連結！"
 
 #: src/common.c:66
-#, fuzzy, c-format
+#, c-format
 msgid "Cannot create cache directory \"%s\"!"
-msgstr "無法建立快取目錄 %s !"
+msgstr "無法建立快取目錄「%s」！"
 
 #. translation hint: date format for today, reorder format codes as necessary
 #: src/date.c:135
 msgid "Today %l:%M %p"
-msgstr ""
+msgstr "今天 %p %l:%M"
 
-#. translation hint: date format for yesterday, reorder format codes as necessary
+#. translation hint: date format for yesterday, reorder format codes as
+#. necessary
 #: src/date.c:144
 msgid "Yesterday %l:%M %p"
-msgstr ""
+msgstr "昨天 %p %l:%M"
 
-#. translation hint: date format for dates older than 2 days but not older than a week, reorder format codes as necessary
+# Taiwan date format: full localized weekday (%A), numeric month (%m);
+# preserves the original date/time meaning.
+#. translation hint: date format for dates older than 2 days but not older than
+#. a week, reorder format codes as necessary
 #: src/date.c:156
 msgid "%a %l:%M %p"
-msgstr ""
+msgstr "%A %p %l:%M"
 
-#. translation hint: date format for dates older than a week but from this year, reorder format codes as necessary
+# Taiwan date format: full localized weekday (%A), numeric month (%m);
+# preserves the original date/time meaning.
+#. translation hint: date format for dates older than a week but from this
+#. year, reorder format codes as necessary
 #: src/date.c:164
 msgid "%b %d %l:%M %p"
-msgstr ""
+msgstr "%m 月 %d 日 %p %l:%M"
 
-#. translation hint: date format for dates from the last years, reorder format codes as necessary
+# Taiwan date format: full localized weekday (%A), numeric month (%m);
+# preserves the original date/time meaning.
+#. translation hint: date format for dates from the last years, reorder format
+#. codes as necessary
 #: src/date.c:167
 msgid "%b %d %Y"
-msgstr ""
+msgstr "%Y 年 %m 月 %d 日"
 
 #: src/export.c:168
-#, fuzzy, c-format
+#, c-format
 msgid "Error renaming %s to %s: %s\n"
-msgstr "無法將 %s 更名為 %s\n"
+msgstr "將 %s 重新命名為 %s 時發生錯誤：%s\n"
 
 #: src/export.c:368 src/export.c:370
-#, fuzzy, c-format
+#, c-format
 msgid "XML error while reading OPML file! Could not import \"%s\"!"
-msgstr "讀入快取檔案 \"%s\" 時發生 XML 錯誤 ! 無法讀入快取檔案!"
+msgstr "讀取 OPML 檔案時發生 XML 錯誤！無法匯入「%s」！"
 
 #: src/export.c:376 src/export.c:378
 #, c-format
-msgid ""
-"Empty document! OPML document \"%s\" should not be empty when importing."
-msgstr "空白文件! OPML \"%s\" 檔案不應是空白檔案。"
+msgid "Empty document! OPML document \"%s\" should not be empty when importing."
+msgstr "文件是空的！匯入的 OPML 文件「%s」不應為空白。"
 
 #: src/export.c:399 src/export.c:401
 #, c-format
 msgid "\"%s\" is not a valid OPML document! Liferea cannot import this file!"
-msgstr "\"%s\" 不是有效的 OPML 檔案! 無法匯入!"
+msgstr "「%s」不是有效的 OPML 文件！Liferea 無法匯入此檔案！"
 
 #: src/export.c:420
 msgid "Imported feed list"
-msgstr "匯入饋流列表"
+msgstr "匯入的訂閱來源清單"
 
 #: src/export.c:432
 msgid "Import Feed List"
-msgstr "匯入饋流列表"
+msgstr "匯入訂閱來源清單"
 
 #: src/export.c:432
 msgid "Import"
 msgstr "匯入"
 
 #: src/export.c:432 src/export.c:449 src/node_sources/opml_source.c:365
-#, fuzzy
 msgid "OPML Files"
-msgstr "選擇檔案"
+msgstr "OPML 檔案"
 
 #: src/export.c:440
 msgid "Error while exporting feed list!"
-msgstr "在匯出饋流列表時錯誤!"
+msgstr "匯出訂閱來源清單時發生錯誤！"
 
 #: src/export.c:442
 msgid "Feed List exported!"
-msgstr "饋流列表已匯出!"
+msgstr "訂閱來源清單已匯出！"
 
 #: src/export.c:449
 msgid "Export Feed List"
-msgstr "匯出饋流列表"
+msgstr "匯出訂閱來源清單"
 
 #: src/export.c:449
 msgid "Export"
 msgstr "匯出"
 
 #: src/feed_parser.c:203
-#, fuzzy
 msgid "Empty document!"
-msgstr "<p>空文件!</p>"
+msgstr "文件是空的！"
 
 #: src/feed_parser.c:212
-#, fuzzy
 msgid "Invalid XML!"
-msgstr "<p>無效 XML!</p>"
+msgstr "XML 格式無效！"
 
 #: src/node_source.c:113
 msgid "Miniflux"
-msgstr ""
-
-#: src/node_source.c:340
-#, fuzzy
-msgid "Source Type"
-msgstr "來源類型:"
+msgstr "Miniflux"
 
 #: src/node_source.c:391
 #, c-format
 msgid "Login for '%s' has not yet completed! Please wait until login is done."
-msgstr ""
+msgstr "「%s」尚未完成登入！請等候登入完成。"
 
 #. FIXME: something is not perfect, because if you immediately
 #. remove the subscription tree afterwards there is a double free
 #: src/node_source.c:557
 #, c-format
 msgid "The '%s' subscription was successfully converted to local feeds!"
-msgstr ""
+msgstr "已成功將「%s」訂閱轉換為本機訂閱來源！"
 
 #: src/node_sources/default_source.c:135 resources/ui/simple_subscription.ui:11
 msgid "New Subscription"
 msgstr "新增訂閱"
 
-#: src/node_sources/google_source.c:192 src/node_sources/reedah_source.c:120
-#: src/node_sources/theoldreader_source.c:122
-msgid "Login failed!"
-msgstr ""
-
 #: src/node_sources/google_source.c:402
-#, fuzzy
 msgid "Google Reader API"
-msgstr "饋流快取"
+msgstr "Google Reader API"
 
 #: src/node_sources/google_source_feed.c:159
 msgid "Could not parse JSON returned by Google Reader API!"
-msgstr ""
+msgstr "無法解析 Google Reader API 傳回的 JSON！"
 
 #: src/node_sources/opml_source.c:312
 msgid "Planet, BlogRoll, OPML"
-msgstr ""
+msgstr "Planet、BlogRoll、OPML"
 
 #: src/node_sources/opml_source.c:365
-#, fuzzy
 msgid "Choose OPML File"
-msgstr "選擇檔案"
+msgstr "選取 OPML 檔案"
 
 #: src/node_sources/opml_source.c:365 src/ui/subscription_dialog.c:302
 #: src/ui/subscription_dialog.c:309
 msgid "_Open"
-msgstr ""
+msgstr "開啟(_O)"
 
 #: src/node_sources/opml_source.h:28
-#, fuzzy
 msgid "New OPML Subscription"
-msgstr "新增訂閱"
+msgstr "新增 OPML 訂閱"
 
 #: src/node_sources/reedah_source.c:331
 msgid "Reedah"
-msgstr ""
+msgstr "Reedah"
 
 #: src/node_sources/reedah_source_feed.c:154
 msgid "Could not parse JSON returned by Reedah API!"
-msgstr ""
+msgstr "無法解析 Reedah API 傳回的 JSON！"
 
 #: src/node_sources/theoldreader_source.c:360
-#, fuzzy
 msgid "TheOldReader"
-msgstr "饋流快取"
+msgstr "TheOldReader"
 
 #: src/node_sources/ttrss_source.c:227 src/node_sources/ttrss_source.c:293
 msgid "TinyTinyRSS HTTP API not reachable!"
-msgstr ""
+msgstr "無法連線至 TinyTinyRSS HTTP API！"
 
 #: src/node_sources/ttrss_source.c:234
 msgid ""
 "TinyTinyRSS subscribing to feed failed! Check if you really passed a feed "
 "URL!"
-msgstr ""
+msgstr "TinyTinyRSS 訂閱失敗！請確認您提供的是訂閱來源的網址！"
 
 #: src/node_sources/ttrss_source.c:300
 msgid "TinyTinyRSS unsubscribing feed failed!"
-msgstr ""
-
-#: src/node_sources/ttrss_source.c:318
-#, c-format
-msgid ""
-"This TinyTinyRSS version does not support removing feeds. Upgrade to version "
-"%s or later!"
-msgstr ""
+msgstr "TinyTinyRSS 取消訂閱失敗！"
 
 #: src/node_sources/ttrss_source.c:468
 msgid "Tiny Tiny RSS"
-msgstr ""
+msgstr "Tiny Tiny RSS"
 
 #: src/node_sources/ttrss_source_feed.c:150
 msgid "Could not parse JSON returned by TinyTinyRSS API!"
-msgstr ""
+msgstr "無法解析 TinyTinyRSS API 傳回的 JSON！"
 
 #: src/node_providers/newsbin.c:100
-#, fuzzy
 msgid "News Bin Properties"
-msgstr "訂閱屬性"
+msgstr "新聞收藏匣屬性"
 
 #: src/node_providers/newsbin.c:104 resources/ui/new_newsbin.ui:8
 msgid "Create News Bin"
-msgstr ""
+msgstr "建立新聞收藏匣"
 
 #: src/node_providers/vfolder.c:52
-#, fuzzy
 msgid "New Search Folder"
-msgstr "新目錄"
+msgstr "新增搜尋資料夾"
 
 #: src/liferea_application.c:257
 msgid ""
 "Start Liferea with its main window in STATE. STATE may be `shown' or `hidden'"
-msgstr ""
+msgstr "以 STATE 指定的主視窗狀態啟動 Liferea。STATE 可為 `shown'（顯示）或 `hidden'（隱藏）"
 
 #: src/liferea_application.c:257
 msgid "STATE"
-msgstr ""
+msgstr "STATE"
 
 #: src/liferea_application.c:258
-#, fuzzy
 msgid "Show version information and exit"
-msgstr " --version        印出 Liferea 版本編號"
+msgstr "顯示版本資訊並結束"
 
 #: src/liferea_application.c:259
-#, fuzzy
 msgid "Add a new subscription"
 msgstr "新增訂閱"
 
 #: src/liferea_application.c:259
 msgid "uri"
-msgstr ""
+msgstr "uri"
 
 #: src/liferea_application.c:260
 msgid "Start with all plugins disabled"
-msgstr ""
+msgstr "啟動時停用所有外掛程式"
 
 #: src/liferea_application.c:265
-#, fuzzy
 msgid "Print debugging messages of all types"
-msgstr "  --debug-all      印出所有類別的除錯訊息"
+msgstr "輸出所有類型的除錯訊息"
 
 #: src/liferea_application.c:266
-#, fuzzy
 msgid "Print debugging messages for the cache handling"
-msgstr "  --debug-cache    印出處理快取時的除錯訊息"
+msgstr "輸出快取處理的除錯訊息"
 
 #: src/liferea_application.c:267
-#, fuzzy
 msgid "Print debugging messages for the configuration handling"
-msgstr "  --debug-conf     印出設定的除錯訊息"
+msgstr "輸出設定處理的除錯訊息"
 
 #: src/liferea_application.c:268
-#, fuzzy
 msgid "Print debugging messages of the database handling"
-msgstr "  --debug-cache    印出處理快取時的除錯訊息"
+msgstr "輸出資料庫處理的除錯訊息"
 
 #: src/liferea_application.c:269
-#, fuzzy
 msgid "Print debugging messages of all GUI functions"
-msgstr "  --debug-gui      印出所有圖形使用者介面的除錯訊息"
+msgstr "輸出所有圖形介面功能的除錯訊息"
 
 #: src/liferea_application.c:270
 msgid ""
 "Enables HTML rendering debugging. Each time Liferea renders HTML output it "
 "will also dump the generated HTML into ~/.cache/liferea/output.html"
 msgstr ""
+"啟用 HTML 呈現除錯功能。Liferea 每次呈現 HTML 輸出時，也會將產生的 HTML 寫入 "
+"~/.cache/liferea/output.html"
 
 #: src/liferea_application.c:271
-#, fuzzy
 msgid "Print debugging messages of all network activity"
-msgstr "  --debug-all      印出所有類別的除錯訊息"
+msgstr "輸出所有網路活動的除錯訊息"
 
 #: src/liferea_application.c:272
-#, fuzzy
 msgid "Print debugging messages of all parsing functions"
-msgstr "  --debug-parsing  印出所有分析功能的除錯訊息"
+msgstr "輸出所有解析功能的除錯訊息"
 
 #: src/liferea_application.c:273
-#, fuzzy
 msgid "Print debugging messages of the feed update processing"
-msgstr "  --debug-update   印出饋流升級的錯誤訊息"
+msgstr "輸出訂閱來源更新處理的除錯訊息"
 
 #: src/liferea_application.c:274
-#, fuzzy
 msgid "Print debugging messages of the search folder matching"
-msgstr "  --debug-cache    印出處理快取時的除錯訊息"
+msgstr "輸出搜尋資料夾規則比對的除錯訊息"
 
 #: src/liferea_application.c:279 src/liferea_application.c:280
-#, fuzzy
 msgid "Print debugging messages for the given topic"
-msgstr "  --debug-cache    印出處理快取時的除錯訊息"
+msgstr "輸出指定主題的除錯訊息"
 
 #. Some libsoup transport errors
 #: src/net.c:475
 msgid "The update request was cancelled"
-msgstr ""
+msgstr "更新請求已取消"
 
 #. http 3xx redirection
 #: src/net.c:478
 msgid "The resource moved permanently to a new location"
-msgstr ""
+msgstr "此資源已永久移至新位置"
 
 #. http 4xx client error
 #: src/net.c:481
-#, fuzzy
 msgid ""
 "You are unauthorized to download this feed. Please update your username and "
 "password in the feed properties dialog box"
-msgstr "您未獲下載此饋流權限。請在饋流屬性視窗中更新輸入您的帳號與密碼。"
+msgstr "您沒有下載此訂閱來源的權限。請在訂閱來源屬性對話方塊中更新使用者名稱與密碼"
 
 #: src/net.c:483
-#, fuzzy
 msgid "Payment required"
-msgstr "Payment Required"
+msgstr "需要付款"
 
 #: src/net.c:484
 msgid "You're not allowed to access this resource"
-msgstr ""
+msgstr "您沒有存取此資源的權限"
 
 #: src/net.c:485
 msgid "Resource Not Found"
-msgstr "未找到資源"
+msgstr "找不到資源"
 
 #: src/net.c:486
 msgid "Method Not Allowed"
-msgstr "方法不允許"
+msgstr "不允許使用此方法"
 
 #: src/net.c:487
 msgid "Not Acceptable"
 msgstr "無法接受"
 
 #: src/net.c:488
-#, fuzzy
 msgid "Proxy authentication required"
-msgstr "代理伺服器需要認證"
+msgstr "代理伺服器需要驗證身分"
 
 #: src/net.c:489
-#, fuzzy
 msgid "Request timed out"
-msgstr "存取逾時"
+msgstr "請求逾時"
 
 #: src/net.c:490
-#, fuzzy
 msgid ""
 "The webserver indicates this feed is discontinued. It's no longer available. "
 "Liferea won't update it anymore but you can still access the cached "
 "headlines."
-msgstr ""
-"此饋流已失效，將不再更新。Liferea 將不會更新它，但是您可以繼續讀取暫存標題。"
+msgstr "網頁伺服器指出此訂閱來源已停止提供服務。Liferea 將不再更新，但您仍可閱讀快取中的文章標題。"
 
 #: src/net.c:491
 msgid "Too many requests. Liferea has to wait a while before trying again."
-msgstr ""
+msgstr "請求次數過多。Liferea 必須稍候才能重試。"
 
 #. http 5xx server errors
 #: src/net.c:494
-#, fuzzy
 msgid "Internal Server Error"
-msgstr "伺服器端的錯誤"
+msgstr "伺服器內部錯誤"
 
 #: src/net.c:495
 msgid "Not Implemented"
-msgstr ""
+msgstr "尚未實作"
 
 #: src/net.c:496
 msgid "Bad Gateway"
-msgstr ""
+msgstr "閘道錯誤"
 
 #: src/net.c:497
-#, fuzzy
 msgid "Service Unavailable"
-msgstr "\"%s\" 不可用!"
+msgstr "服務無法使用"
 
 #: src/net.c:498
 msgid "Gateway Timeout"
-msgstr ""
+msgstr "閘道逾時"
 
 #: src/net.c:499
 msgid "HTTP Version Not Supported"
-msgstr ""
+msgstr "不支援此 HTTP 版本"
 
 #: src/net.c:503
-#, fuzzy
 msgid "An unknown networking error happened!"
-msgstr "(未知的網路錯誤)"
+msgstr "發生未知的網路錯誤！"
 
 #: src/node.c:651
 #, c-format
 msgid "Failed to create feed file: %s"
-msgstr ""
+msgstr "無法建立訂閱來源檔案：%s"
 
 #: src/node.c:670
-#, fuzzy
 msgid "Feed file exported from Liferea"
-msgstr "饋流列表已匯出!"
+msgstr "從 Liferea 匯出的訂閱來源檔案"
 
 #: src/node.c:685
-#, fuzzy, c-format
+#, c-format
 msgid "Error while saving feed file"
-msgstr "在匯出饋流列表時錯誤!"
+msgstr "儲存訂閱來源檔案時發生錯誤"
 
 #: src/parsers/atom10.c:241
 msgid "Website"
-msgstr ""
+msgstr "網站"
 
-#: src/parsers/ns_ag.c:70
-msgid "%b %d %H:%M"
-msgstr ""
-
-#. in-memory check function	feedlist.opml rule id         		  rule menu label       	positive menu option    negative menu option    has param
+#. in-memory check function        feedlist.opml rule id
+#. rule menu label               positive menu option    negative menu option
+#. has param
 #. ========================================================================================================================================================================================
 #: src/rule.c:272
 msgid "Item"
-msgstr "項目"
+msgstr "文章（標題與內文）"
 
 #: src/rule.c:272 src/rule.c:273 src/rule.c:274 src/rule.c:275 src/rule.c:281
 #: src/rule.c:282 src/rule.c:283
@@ -603,16 +549,15 @@ msgstr "不包含"
 
 #: src/rule.c:273
 msgid "Item title"
-msgstr "項目標題"
+msgstr "文章標題"
 
 #: src/rule.c:274
 msgid "Item body"
-msgstr "項目內容"
+msgstr "文章內文"
 
 #: src/rule.c:275
-#, fuzzy
 msgid "Item author"
-msgstr "項目內容"
+msgstr "文章作者"
 
 #: src/rule.c:276
 msgid "Read status"
@@ -628,182 +573,149 @@ msgstr "已讀"
 
 #: src/rule.c:277
 msgid "Flag status"
-msgstr "標籤狀態"
+msgstr "旗標狀態"
 
 #: src/rule.c:277
 msgid "is flagged"
-msgstr "以標籤"
+msgstr "已加上旗標"
 
 #: src/rule.c:277
 msgid "is unflagged"
-msgstr "未標籤"
+msgstr "未加上旗標"
 
 #: src/rule.c:278
-#, fuzzy
 msgid "Enclosure"
 msgstr "附件"
 
 #: src/rule.c:278 src/rule.c:279
-#, fuzzy
 msgid "included"
-msgstr "包含圖片"
+msgstr "包含"
 
 #: src/rule.c:278 src/rule.c:279
-#, fuzzy
 msgid "not included"
-msgstr "包含圖片"
+msgstr "不包含"
 
 #: src/rule.c:279
 msgid "Podcast"
-msgstr ""
+msgstr "Podcast"
 
 #: src/rule.c:280
-#, fuzzy
 msgid "Category"
 msgstr "分類"
 
 #: src/rule.c:280
-#, fuzzy
 msgid "is set"
-msgstr "已讀"
+msgstr "已設定為"
 
 #: src/rule.c:280
 msgid "is not set"
-msgstr ""
+msgstr "未設定為"
 
 #: src/rule.c:281
 msgid "Feed title"
-msgstr "饋流標題"
+msgstr "訂閱來源標題"
 
 #: src/rule.c:282
-#, fuzzy
 msgid "Feed source"
-msgstr "饋流來源"
+msgstr "訂閱來源"
 
 #: src/rule.c:283
 msgid "Parent folder title"
-msgstr ""
+msgstr "上層資料夾名稱"
 
 #: src/subscription.c:111
-#, fuzzy, c-format
+#, c-format
 msgid "Subscription \"%s\" is already being updated!"
-msgstr "此饋流 \"%s\" 已經更新!"
+msgstr "訂閱來源「%s」正在更新中！"
 
 #: src/subscription.c:116
-#, fuzzy, c-format
-msgid ""
-"The subscription \"%s\" was discontinued. Liferea won't update it anymore!"
-msgstr "饋流 %s 已經失效。Liferea 將不會更新它。"
+#, c-format
+msgid "The subscription \"%s\" was discontinued. Liferea won't update it anymore!"
+msgstr "訂閱來源「%s」已停止提供服務。Liferea 將不再更新！"
 
 #: src/subscription.c:232
 #, c-format
 msgid "The URL of \"%s\" has changed permanently and was updated"
-msgstr "\"%s\" 已經更新為永久網址。"
+msgstr "「%s」的網址已永久變更，並已更新"
 
 #: src/subscription.c:238
 #, c-format
 msgid "\"%s\" has not changed since last update"
-msgstr "\"%s\" 自從最後更新後沒有改變。"
+msgstr "「%s」自上次更新後未有變更"
 
 #: src/subscription.c:251
 #, c-format
 msgid "\"%s\" is discontinued. Liferea won't updated it anymore!"
-msgstr "\"%s\" 終止更新。Liferea 將不會更新此饋流!"
+msgstr "「%s」已停止提供服務。Liferea 將不再更新！"
 
 #: src/subscription.c:265 src/subscription.c:335
-#, fuzzy, c-format
-msgid "Updating (%d / %d) ..."
-msgstr "更新: \"%s\""
-
-#: src/subscription.c:337
-#, fuzzy, c-format
-msgid "Updating '%s'..."
-msgstr "更新: \"%s\""
-
-#: src/ui/auth_dialog.c:83
 #, c-format
-msgid "Enter the username and password for \"%s\" (%s):"
-msgstr "輸入使用者名稱與密碼 \"%s\" (%s):"
+msgid "Updating (%d / %d) ..."
+msgstr "正在更新（%d / %d）…"
 
 #: src/ui/auth_dialog.c:85
 msgid "Unknown source"
 msgstr "未知來源"
 
-#: src/ui/feed_list_view.c:127
-msgid "(Empty)"
-msgstr ""
-
 #: src/ui/feed_list_view.c:263 resources/ui/mainwindow.ui:310
-#, fuzzy
 msgid "_Update"
-msgstr "/更新(U)"
+msgstr "更新(_U)"
 
 #: src/ui/feed_list_view.c:265
-#, fuzzy
 msgid "_Update Folder"
-msgstr "/更新目錄(_U)"
+msgstr "更新資料夾(_U)"
 
 #: src/ui/feed_list_view.c:275
-#, fuzzy
 msgid "New _Subscription..."
-msgstr "新增訂閱(_N)..."
+msgstr "新增訂閱(_S)…"
 
 #: src/ui/feed_list_view.c:278 resources/ui/mainwindow.ui:273
 msgid "New _Folder..."
-msgstr "新目錄(_F)..."
+msgstr "新增資料夾(_F)…"
 
 #: src/ui/feed_list_view.c:281 resources/ui/mainwindow.ui:277
-#, fuzzy
 msgid "New S_earch Folder..."
-msgstr "新目錄(_F)..."
+msgstr "新增搜尋資料夾(_E)…"
 
 #: src/ui/feed_list_view.c:282
-#, fuzzy
 msgid "New S_ource..."
-msgstr "/新增(_N)/新增目錄(_O)"
+msgstr "新增來源(_O)…"
 
 #: src/ui/feed_list_view.c:283 resources/ui/mainwindow.ui:285
-#, fuzzy
 msgid "New _News Bin..."
-msgstr "/新增(_N)/新增目錄(_O)"
+msgstr "新增新聞收藏匣(_N)…"
 
 #: src/ui/feed_list_view.c:286
-#, fuzzy
 msgid "_New"
-msgstr "/新增(_N)"
+msgstr "新增(_N)"
 
 #: src/ui/feed_list_view.c:295
-#, fuzzy
 msgid "Sort Feeds"
-msgstr "匯入饋流列表"
+msgstr "排序訂閱來源"
 
 #: src/ui/feed_list_view.c:303
-#, fuzzy
 msgid "_Mark All As Read"
-msgstr "/全部標示為已讀(_M)"
+msgstr "全部標示為已讀(_M)"
 
 #: src/ui/feed_list_view.c:305
 msgid "_Export Items To File"
-msgstr ""
+msgstr "將文章匯出至檔案(_E)"
 
 #: src/ui/feed_list_view.c:313
 msgid "_Rebuild"
-msgstr ""
+msgstr "重建(_R)"
 
 #: src/ui/feed_list_view.c:321 src/ui/feed_list_view.c:958
-#, fuzzy
 msgid "_Delete"
-msgstr "/刪除饋流(_D)"
+msgstr "刪除(_D)"
 
 #: src/ui/feed_list_view.c:322 resources/ui/mainwindow.ui:330
-#, fuzzy
 msgid "_Properties"
-msgstr "屬性(_P)..."
+msgstr "屬性(_P)"
 
 #: src/ui/feed_list_view.c:329
-#, fuzzy
 msgid "Convert To Local Subscriptions..."
-msgstr "新增訂閱(_N)..."
+msgstr "轉換為本機訂閱…"
 
 #: src/ui/feed_list_view.c:612
 #, c-format
@@ -811,16 +723,18 @@ msgid ""
 "%s\n"
 "<i>Rebuilding</i>"
 msgstr ""
+"%s\n"
+"<i>正在重建</i>"
 
 #: src/ui/feed_list_view.c:948
 #, c-format
 msgid "Are you sure that you want to delete \"%s\" and its contents?"
-msgstr "您確定要刪除 %s 及其內容嗎？"
+msgstr "確定要刪除「%s」及其內容嗎？"
 
 #: src/ui/feed_list_view.c:948
 #, c-format
 msgid "Are you sure that you want to delete \"%s\"?"
-msgstr "您確定要刪除 %s 嗎 ？"
+msgstr "確定要刪除「%s」嗎？"
 
 #: src/ui/feed_list_view.c:960
 msgid "Deletion Confirmation"
@@ -829,61 +743,52 @@ msgstr "刪除確認"
 #: src/ui/feed_list_view.c:988
 #, c-format
 msgid ""
-"Are you sure that you want to add a new subscription with URL \"%s\"? "
-"Another subscription with the same URL already exists (\"%s\")."
-msgstr ""
+"Are you sure that you want to add a new subscription with URL \"%s\"? Another"
+" subscription with the same URL already exists (\"%s\")."
+msgstr "確定要新增網址為「%s」的訂閱嗎？已有另一個訂閱使用相同網址（「%s」）。"
 
 #: src/ui/feed_list_view.c:1001 resources/ui/google_source.ui:154
 #: resources/ui/search_folder.ui:59
 msgid "_Add"
-msgstr ""
-
-#: src/ui/feed_list_view.c:1003
-#, fuzzy
-msgid "Adding Duplicate Subscription Confirmation"
-msgstr "刪除確認"
+msgstr "新增(_A)"
 
 #: src/ui/icons.c:54
 #, c-format
 msgid "Couldn't find pixmap file: %s"
-msgstr "無法找到圖檔: %s"
+msgstr "找不到點陣圖檔案：%s"
 
 #: src/ui/item_list_view.c:601
 msgid " <span background='red' color='white'> important </span> "
-msgstr ""
+msgstr " <span background='red' color='white'> 重要 </span> "
 
 #: src/ui/item_list_view.c:736 resources/ui/mainwindow.ui:369
 msgid "Open In _Tab"
-msgstr ""
+msgstr "在分頁中開啟(_T)"
 
 #: src/ui/item_list_view.c:740 resources/ui/mainwindow.ui:373
-#, fuzzy
 msgid "_Open In Browser"
-msgstr "載入瀏覽器(_L)"
+msgstr "在瀏覽器中開啟(_O)"
 
 #: src/ui/item_list_view.c:744 resources/ui/mainwindow.ui:377
-#, fuzzy
 msgid "Open In _External Browser"
-msgstr "<span weight=\"bold\">外部瀏覽器設定</span>"
+msgstr "在外部瀏覽器中開啟(_E)"
 
 #: src/ui/item_list_view.c:749
 msgid "Email The Author"
-msgstr ""
+msgstr "寄電子郵件給作者"
 
 #: src/ui/item_list_view.c:774
-#, fuzzy
 msgid "Copy to News Bin"
-msgstr "新視窗"
+msgstr "複製到新聞收藏匣"
 
 #: src/ui/item_list_view.c:782
 #, c-format
 msgid "_Bookmark at %s"
-msgstr ""
+msgstr "加入 %s 的書籤(_B)"
 
 #: src/ui/item_list_view.c:788
-#, fuzzy
 msgid "Copy Item _Location"
-msgstr "/複製連結位址(_C)"
+msgstr "複製文章位址(_L)"
 
 #: src/ui/item_list_view.c:797 resources/ui/mainwindow.ui:355
 msgid "Toggle _Read Status"
@@ -891,37 +796,27 @@ msgstr "切換閱讀狀態(_R)"
 
 #: src/ui/item_list_view.c:801 resources/ui/mainwindow.ui:359
 msgid "Toggle Item _Flag"
-msgstr "切換項目旗標(_F)"
+msgstr "切換文章旗標(_F)"
 
 #: src/ui/item_list_view.c:805
-#, fuzzy
 msgid "R_emove Item"
-msgstr "/移除項目(_E)"
-
-#: src/ui/item_list_view.c:1062
-msgid "Headline"
-msgstr "標題"
-
-#: src/ui/item_list_view.c:1071
-msgid "Date"
-msgstr "日期"
+msgstr "移除文章(_E)"
 
 #: src/ui/preferences_dialog.c:68 src/ui/subscription_dialog.c:51
-#, fuzzy
 msgid "minutes"
-msgstr "分鐘。"
+msgstr "分鐘"
 
 #: src/ui/preferences_dialog.c:69 src/ui/subscription_dialog.c:52
 msgid "hours"
-msgstr ""
+msgstr "小時"
 
 #: src/ui/preferences_dialog.c:70 src/ui/subscription_dialog.c:53
 msgid "days"
-msgstr ""
+msgstr "天"
 
 #: src/ui/preferences_dialog.c:75
 msgid "Space"
-msgstr "空白"
+msgstr "空白鍵"
 
 #: src/ui/preferences_dialog.c:76
 msgid "<Ctrl> Space"
@@ -932,262 +827,191 @@ msgid "<Alt> Space"
 msgstr "<Alt> 空白鍵"
 
 #: src/ui/preferences_dialog.c:82
-#, fuzzy
 msgid "Normal View"
-msgstr "本地檔案(_L)"
+msgstr "標準檢視"
 
 #: src/ui/preferences_dialog.c:83
-#, fuzzy
 msgid "Wide View"
-msgstr "檢視項目(_V)"
+msgstr "寬螢幕檢視"
 
 #: src/ui/preferences_dialog.c:84
 msgid "Automatic"
-msgstr ""
+msgstr "自動"
 
 #: src/ui/preferences_dialog.c:89
-#, fuzzy
 msgid "Default Browser"
-msgstr "瀏覽器"
+msgstr "預設瀏覽器"
 
 #: src/ui/preferences_dialog.c:90
 msgid "Manual"
 msgstr "手動"
 
 #: src/ui/preferences_dialog.c:383
-#, fuzzy
 msgid "Enable or disable this plugin"
-msgstr "<span weight=\"bold\">外部瀏覽器設定</span>"
+msgstr "啟用或停用此外掛程式"
 
 #: src/ui/preferences_dialog.c:389
 msgid "Configure this plugin"
-msgstr ""
+msgstr "設定此外掛程式"
 
 #. add remove button
 #: src/ui/rule_editor.c:180
-#, fuzzy
 msgid "Remove"
-msgstr "移除所有項目(_A)"
+msgstr "移除"
 
 #: src/ui/search_dialog.c:127
-#, fuzzy
 msgid "Saved Search"
-msgstr "Feedster 搜尋"
+msgstr "已儲存的搜尋"
 
 #: src/ui/subscription_dialog.c:302 src/ui/subscription_dialog.c:309
 msgid "Choose File"
-msgstr "選擇檔案"
+msgstr "選取檔案"
 
 #: src/ui/subscription_dialog.c:378
-#, fuzzy, c-format
+#, c-format
 msgid "The provider of this feed suggests an update interval of %d minute."
 msgid_plural ""
 "The provider of this feed suggests an update interval of %d minutes."
-msgstr[0] "饋流供應者建議更新頻率為 %d 分鐘"
-msgstr[1] "饋流供應者建議更新頻率為 %d 分鐘"
+msgstr[0] "此訂閱來源的提供者建議每 %d 分鐘更新一次。"
 
 #: src/ui/subscription_dialog.c:382
 msgid "This feed specifies no default update interval."
-msgstr "此饋流未指定預設更新頻率"
+msgstr "此訂閱來源未指定預設更新間隔。"
 
 #: src/ui/ui_common.c:204
-#, fuzzy
 msgid "All Files"
-msgstr "本地檔案(_L)"
+msgstr "所有檔案"
 
 #: src/update_job.c:68
 #, c-format
 msgid "Error opening temp file %s to use for filtering!"
-msgstr "當開始暫存檔 %s 以處理過濾時，發生錯誤!"
+msgstr "無法開啟用於篩選的暫存檔 %s！"
 
 #: src/update_job.c:90
 #, c-format
 msgid "%s exited with status %d"
-msgstr "%s 終止，錯誤代碼： %d"
+msgstr "%s 已結束，狀態碼為 %d"
 
 #: src/update_job.c:96 src/update_job.c:317
 #, c-format
 msgid "Error: Could not open pipe \"%s\""
-msgstr "錯誤: 無法開啟管道 \"%s\"!"
+msgstr "錯誤：無法開啟管線「%s」"
 
 #: src/update_job.c:100
-#, fuzzy
 msgid "Error: Could not write temporary file!"
-msgstr "錯誤: 無法開啟檔案 \"%s\"!"
+msgstr "錯誤：無法寫入暫存檔！"
 
 #. FIXME: maybe setting request->returncode would be better
 #: src/update_job.c:348
 #, c-format
 msgid "Error: Could not open file \"%s\""
-msgstr "錯誤: 無法開啟檔案 \"%s\"!"
+msgstr "錯誤：無法開啟檔案「%s」"
 
 #: src/update_job.c:354
 #, c-format
 msgid "Error: There is no file \"%s\""
-msgstr "錯誤: 無此檔案 \"%s\"!"
+msgstr "錯誤：檔案「%s」不存在"
 
 #: src/webkit/liferea_web_view.c:174
 #, c-format
 msgid "_Bookmark Link at %s"
-msgstr ""
+msgstr "將連結加入 %s 的書籤(_B)"
 
 #: src/webkit/liferea_web_view.c:177
-#, fuzzy
 msgid "Open Link In _Tab"
-msgstr "/在 Tab 開啟連結(_T)"
+msgstr "在分頁中開啟連結(_T)"
 
 #: src/webkit/liferea_web_view.c:178
-#, fuzzy
 msgid "Open Link In Browser"
-msgstr "/開啟連結(_L)"
+msgstr "在瀏覽器中開啟連結"
 
 #: src/webkit/liferea_web_view.c:179
-#, fuzzy
 msgid "Open Link In External Browser"
-msgstr "/開啟連結(_L)"
+msgstr "在外部瀏覽器中開啟連結"
 
-#. menu_add_item(context_menu, bookmarkLabel, linkActionMap, "social-bookmark-link", bookmarkParams);
+#. menu_add_item(context_menu, bookmarkLabel, linkActionMap, "social-bookmark-
+#. link", bookmarkParams);
 #: src/webkit/liferea_web_view.c:184
-#, fuzzy
 msgid "_Copy Link Location"
-msgstr "/複製連結位址(_C)"
+msgstr "複製連結位址(_C)"
 
 #: src/webkit/liferea_web_view.c:187
-#, fuzzy
 msgid "_View Image"
-msgstr "檢視項目(_V)"
+msgstr "檢視圖片(_V)"
 
 #: src/webkit/liferea_web_view.c:188
-#, fuzzy
 msgid "_Copy Image Location"
-msgstr "/複製連結位址(_C)"
+msgstr "複製圖片位址(_C)"
 
 #: src/webkit/liferea_web_view.c:191
-#, fuzzy
 msgid "S_ave Link As"
-msgstr "/另存新檔為..."
+msgstr "將連結另存新檔(_A)"
 
 #: src/webkit/liferea_web_view.c:194
 msgid "S_ave Image As"
-msgstr ""
+msgstr "將圖片另存新檔(_A)"
 
 #: src/webkit/liferea_web_view.c:199
-#, fuzzy
 msgid "_Subscribe..."
-msgstr "/訂閱(_S)"
+msgstr "訂閱(_S)…"
 
 #: src/webkit/liferea_web_view.c:203
 msgid "_Copy"
-msgstr ""
+msgstr "複製(_C)"
 
 #: src/webkit/liferea_web_view.c:207
 msgid "_Increase Text Size"
-msgstr "放大字型(_I)"
+msgstr "放大文字(_I)"
 
 #: src/webkit/liferea_web_view.c:208
 msgid "_Decrease Text Size"
-msgstr "縮小字型(D)"
-
-#: src/xml.c:427
-#, fuzzy
-msgid "[There were more errors. Output was truncated!]"
-msgstr "[解析器的錯誤訊息已截去！]"
+msgstr "縮小文字(_D)"
 
 #: src/xml.c:593
-#, fuzzy
 msgid "XML Parser: Could not parse document:\n"
-msgstr ""
-"xmlReadMemory(): 無法解析文件：\n"
-"%s%s"
+msgstr "XML 解析器：無法解析文件：\n"
 
 #: resources/ui/about.ui:62
 msgid "Liferea is a news aggregator for GTK+"
-msgstr "Liferea 是 GTK+ 新聞資訊蒐集器"
+msgstr "Liferea 是適用於 GTK+ 的新聞彙整閱讀器"
 
 #: resources/ui/about.ui:68
 msgid "About"
 msgstr "關於"
 
 #: resources/ui/about.ui:125
-#, fuzzy
 msgid "Liferea Homepage"
-msgstr "Lifeera 偏好"
-
-#: resources/ui/auth.ui:10
-msgid "Authentication"
-msgstr "認證"
-
-#: resources/ui/auth.ui:32
-#, fuzzy
-msgid "Enter the username and password for \"%s\" (%s)"
-msgstr "輸入使用者名稱與密碼 \"%s\" (%s):"
+msgstr "Liferea 首頁"
 
 #: resources/ui/auth.ui:49 resources/ui/properties.ui:513
 msgid "User_name:"
-msgstr "使用者名稱:"
+msgstr "使用者名稱(_N)："
 
 #: resources/ui/auth.ui:73 resources/ui/properties.ui:535
 msgid "_Password:"
-msgstr "密碼(_P):"
-
-#: resources/ui/auth.ui:111 resources/ui/google_source.ui:148
-#: resources/ui/reedah_source.ui:100
-#, fuzzy
-msgid "Cancel"
-msgstr "更新全部(_A)"
-
-#: resources/ui/auth.ui:117 resources/ui/reedah_source.ui:106
-msgid "OK"
-msgstr ""
-
-#: resources/ui/google_source.ui:7
-#, fuzzy
-msgid "Add Google Reader API Account"
-msgstr "饋流快取"
+msgstr "密碼(_P)："
 
 #: resources/ui/google_source.ui:23
 msgid ""
 "Please enter the details of the new Google Reader API compatible "
 "subscription."
-msgstr ""
-
-#: resources/ui/google_source.ui:38
-#, fuzzy
-msgid "_Name"
-msgstr "饋流名稱(_N):"
-
-#: resources/ui/google_source.ui:64 resources/ui/reedah_source.ui:71
-#: resources/ui/theoldreader_source.ui:67
-msgid "_Username (Email)"
-msgstr ""
-
-#: resources/ui/google_source.ui:89 resources/ui/reedah_source.ui:59
-#: resources/ui/theoldreader_source.ui:55 resources/ui/ttrss_source.ui:75
-#, fuzzy
-msgid "_Password"
-msgstr "密碼(_P):"
-
-#: resources/ui/google_source.ui:115
-#, fuzzy
-msgid "_Server"
-msgstr "伺服器端的錯誤"
+msgstr "請輸入新訂閱服務的詳細資料，此服務須相容於 Google Reader API。"
 
 #: resources/ui/mainwindow.ui:160
 msgid "page 1"
-msgstr ""
+msgstr "第 1 頁"
 
 #: resources/ui/mainwindow.ui:195
 msgid "page 2"
-msgstr ""
+msgstr "第 2 頁"
 
 #: resources/ui/mainwindow.ui:204 resources/ui/prefs.ui:437
 msgid "Headlines"
-msgstr "標題"
+msgstr "文章清單"
 
 #: resources/ui/mainwindow.ui:255
-#, fuzzy
 msgid "_Subscriptions"
-msgstr "新增訂閱"
+msgstr "訂閱(_S)"
 
 #: resources/ui/mainwindow.ui:259
 msgid "Update _All"
@@ -1199,160 +1023,59 @@ msgstr "全部標示為已讀(_R)"
 
 #: resources/ui/mainwindow.ui:269
 msgid "_New Subscription..."
-msgstr "新增訂閱(_N)..."
+msgstr "新增訂閱(_N)…"
 
 #: resources/ui/mainwindow.ui:281
-#, fuzzy
 msgid "New _Source..."
-msgstr "/新增(_N)/新增目錄(_O)"
+msgstr "新增來源(_S)…"
 
 #: resources/ui/mainwindow.ui:291
 msgid "_Import Feed List..."
-msgstr "匯入饋流列表(_I)..."
+msgstr "匯入訂閱來源清單(_I)…"
 
 #: resources/ui/mainwindow.ui:295
 msgid "_Export Feed List..."
-msgstr "匯出饋流列表(_E)..."
+msgstr "匯出訂閱來源清單(_E)…"
 
 #: resources/ui/mainwindow.ui:301
-#, fuzzy
 msgid "_Quit"
-msgstr "/離開(_Q)"
-
-#: resources/ui/mainwindow.ui:306
-#, fuzzy
-msgid "_Feed"
-msgstr "饋流(_F)"
-
-#: resources/ui/mainwindow.ui:314
-#, fuzzy
-msgid "_Mark Items Read"
-msgstr "全部標示為已讀"
-
-#: resources/ui/mainwindow.ui:320
-#, fuzzy
-msgid "Remove _All Items"
-msgstr "移除所有項目(_A)"
-
-#: resources/ui/mainwindow.ui:324
-#, fuzzy
-msgid "_Remove"
-msgstr "移除所有項目(_A)"
-
-#: resources/ui/mainwindow.ui:335
-#, fuzzy
-msgid "_Item"
-msgstr "項目(_I)"
-
-#: resources/ui/mainwindow.ui:339
-msgid "_Next Unread Item"
-msgstr "下筆未讀項目(_N)"
-
-#: resources/ui/mainwindow.ui:345
-msgid "Previous Item"
-msgstr ""
-
-#: resources/ui/mainwindow.ui:349
-#, fuzzy
-msgid "Next Item"
-msgstr "下筆未讀項目(_N)"
-
-#: resources/ui/mainwindow.ui:363
-#, fuzzy
-msgid "R_emove"
-msgstr "/移除項目(_E)"
-
-#: resources/ui/mainwindow.ui:382
-msgid "_View"
-msgstr "檢視項目(_V)"
-
-#: resources/ui/mainwindow.ui:386
-msgid "_Fullscreen"
-msgstr ""
-
-#: resources/ui/mainwindow.ui:392
-msgid "Zoom _In"
-msgstr ""
-
-#: resources/ui/mainwindow.ui:396
-msgid "Zoom _Out"
-msgstr ""
-
-#: resources/ui/mainwindow.ui:400
-#, fuzzy
-msgid "_Normal size"
-msgstr "本地檔案(_L)"
-
-#: resources/ui/mainwindow.ui:406
-msgid "_Reduced Feed List"
-msgstr ""
+msgstr "結束(_Q)"
 
 #: resources/ui/mainwindow.ui:411
 msgid "_Tools"
-msgstr ""
+msgstr "工具(_T)"
 
 #: resources/ui/mainwindow.ui:419
-#, fuzzy
 msgid "_Update Monitor"
-msgstr "/更新目錄(_U)"
+msgstr "更新監視器(_U)"
 
 #: resources/ui/mainwindow.ui:423
-#, fuzzy
 msgid "_Sort Feeds"
-msgstr "匯入饋流列表"
+msgstr "排序訂閱來源(_S)"
 
 #: resources/ui/mainwindow.ui:429
-#, fuzzy
 msgid "_Preferences"
-msgstr "偏好設定"
-
-#: resources/ui/mainwindow.ui:440
-#, fuzzy
-msgid "S_earch"
-msgstr "搜尋"
-
-#: resources/ui/mainwindow.ui:444
-#, fuzzy
-msgid "Search All Feeds..."
-msgstr "搜尋所有饋流"
+msgstr "偏好設定(_P)"
 
 #: resources/ui/mainwindow.ui:449
 msgid "_Help"
-msgstr "求助(_H)"
+msgstr "說明(_H)"
 
 #: resources/ui/mainwindow.ui:453
 msgid "_Contents"
-msgstr "內容(_C)"
+msgstr "說明內容(_C)"
 
 #: resources/ui/mainwindow.ui:457
 msgid "_Shortcuts"
-msgstr ""
+msgstr "快速鍵(_S)"
 
 #: resources/ui/mainwindow.ui:463
 msgid "_About"
 msgstr "關於(_A)"
 
-#: resources/ui/mark_read_dialog.ui:11
-#, fuzzy
-msgid "Mark all as read ?"
-msgstr "全部標示為已讀(_R)"
-
-#: resources/ui/mark_read_dialog.ui:27
-#, fuzzy
-msgid "_Mark all as read"
-msgstr "全部標示為已讀(_R)"
-
 #: resources/ui/mark_read_dialog.ui:46
 msgid "Do not ask again"
-msgstr ""
-
-#: resources/ui/new_folder.ui:8
-msgid "New Folder"
-msgstr "新目錄"
-
-#: resources/ui/new_folder.ui:23
-msgid "_Folder name:"
-msgstr "目錄名稱:(_F)"
+msgstr "不再詢問"
 
 #: resources/ui/new_folder.ui:69 resources/ui/new_newsbin.ui:81
 #: resources/ui/node_source.ui:77 resources/ui/opml_source.ui:80
@@ -1360,175 +1083,144 @@ msgstr "目錄名稱:(_F)"
 #: resources/ui/search_folder.ui:143 resources/ui/simple_subscription.ui:95
 #: resources/ui/theoldreader_source.ui:103 resources/ui/ttrss_source.ui:123
 msgid "_OK"
-msgstr ""
-
-#: resources/ui/new_newsbin.ui:23
-msgid "_News Bin Name:"
-msgstr ""
+msgstr "確定(_O)"
 
 #: resources/ui/new_newsbin.ui:47
 msgid "_Always show in Reduced Feed List"
-msgstr ""
-
-#: resources/ui/node_source.ui:11
-msgid "Source Selection"
-msgstr ""
-
-#: resources/ui/node_source.ui:28
-msgid "_Select the source type you want to add..."
-msgstr ""
-
-#: resources/ui/opml_source.ui:7
-msgid "Add OPML"
-msgstr ""
+msgstr "一律在精簡訂閱來源清單中顯示(_A)"
 
 #: resources/ui/opml_source.ui:23
 msgid ""
 "Please specify a local file or an URL pointing to a valid OPML feed list."
-msgstr ""
-
-#: resources/ui/opml_source.ui:35
-#, fuzzy
-msgid "_Location"
-msgstr "/複製連結位址(_C)"
+msgstr "請指定有效 OPML 訂閱來源清單的本機檔案或網址。"
 
 #: resources/ui/opml_source.ui:50
-#, fuzzy
 msgid "_Select File"
-msgstr "選擇檔案..."
+msgstr "選取檔案(_S)"
 
 #: resources/ui/plugins.ui:9
 msgid "Plugin Manager"
-msgstr ""
+msgstr "外掛程式管理員"
 
 #: resources/ui/plugins.ui:43
 msgid "Con_figure"
-msgstr ""
+msgstr "設定(_F)"
 
 #: resources/ui/plugins.ui:51 resources/ui/prefs.ui:786
 msgid "_Close"
-msgstr ""
+msgstr "關閉(_C)"
 
 #: resources/ui/prefs.ui:19
 msgid "Liferea Preferences"
-msgstr "Lifeera 偏好"
+msgstr "Liferea 偏好設定"
 
 #: resources/ui/prefs.ui:45
 msgid "Feed Cache Handling"
-msgstr ""
+msgstr "訂閱來源快取處理"
 
 #: resources/ui/prefs.ui:59
 msgid "Default _number of items per feed to save:"
-msgstr "Liferea 退出時單一饋流最多儲存項目數: (_N)"
+msgstr "每個訂閱來源預設儲存的文章數(_N)："
 
 #: resources/ui/prefs.ui:76 resources/ui/properties.ui:456
 msgid "0"
-msgstr ""
+msgstr "0"
 
 #: resources/ui/prefs.ui:97
-#, fuzzy
 msgid "Feed Update Settings"
-msgstr "饋流快取"
+msgstr "訂閱來源更新設定"
 
 #: resources/ui/prefs.ui:113
-#, fuzzy
 msgid "_Update all subscriptions at startup."
-msgstr "新增訂閱"
+msgstr "啟動時更新所有訂閱(_U)。"
 
 #: resources/ui/prefs.ui:125
 msgid "Default Feed Refresh _Interval:"
-msgstr "饋流更新週期(_I):"
+msgstr "預設訂閱來源更新間隔(_I)："
 
 #: resources/ui/prefs.ui:140 resources/ui/properties.ui:128
 msgid "1"
-msgstr ""
+msgstr "1"
 
 #: resources/ui/prefs.ui:169
 msgid "Feeds"
-msgstr "饋流"
+msgstr "訂閱來源"
 
 #: resources/ui/prefs.ui:189
-#, fuzzy
 msgid "Folder Display Settings"
-msgstr "<span weight=\"bold\">饋流顯示設定</span>"
+msgstr "資料夾顯示設定"
 
 #: resources/ui/prefs.ui:204
 msgid "_Show the items of all child feeds when a folder is selected."
-msgstr "當目錄被選取時，顯示所有子饋流項目(_S)"
+msgstr "選取資料夾時，顯示其中所有訂閱來源的文章(_S)。"
 
 #: resources/ui/prefs.ui:218
 msgid "_Hide read items."
-msgstr "隱藏閱讀過的項目(_H)"
+msgstr "隱藏已讀文章(_H)。"
 
 #: resources/ui/prefs.ui:239
-#, fuzzy
 msgid "Feed Icons (Favicons)"
-msgstr "<span weight=\"bold\">饋流圖示</span>"
+msgstr "訂閱來源圖示（網站圖示）"
 
 #: resources/ui/prefs.ui:253
 msgid "_Update all favicons now"
-msgstr "更新所有饋流圖示(_U)"
+msgstr "立即更新所有網站圖示(_U)"
 
 #: resources/ui/prefs.ui:273
 msgid "Folders"
-msgstr "虛擬目錄"
+msgstr "資料夾"
 
 #: resources/ui/prefs.ui:295
-#, fuzzy
 msgid "Reading Headlines"
-msgstr "標題"
+msgstr "閱讀文章"
 
 #: resources/ui/prefs.ui:309
 msgid "_Skim through articles with:"
-msgstr "快速檢閱文章的方式：(_S)"
+msgstr "快速瀏覽文章的按鍵(_S)："
 
 #: resources/ui/prefs.ui:321
 msgid "_Default View Mode:"
-msgstr ""
+msgstr "預設檢視模式(_D)："
 
 #: resources/ui/prefs.ui:335
 msgid "_Defer removing read items from folders and search folders."
-msgstr ""
+msgstr "延後從資料夾與搜尋資料夾中移除已讀文章(_D)。"
 
 #: resources/ui/prefs.ui:349
 msgid "Ask for confirmation when marking all items as read."
-msgstr ""
+msgstr "將所有文章標示為已讀時要求確認。"
 
 #: resources/ui/prefs.ui:393
-#, fuzzy
 msgid "Web Integration"
-msgstr "方位"
+msgstr "網路服務整合"
 
 #: resources/ui/prefs.ui:407
 msgid "_Post Bookmarks to"
-msgstr ""
+msgstr "將書籤發布至(_P)"
 
 #: resources/ui/prefs.ui:458
-#, fuzzy
 msgid "Internal Browser Settings"
-msgstr "<span weight=\"bold\">內部瀏覽器設定</span>"
+msgstr "內部瀏覽器設定"
 
 #: resources/ui/prefs.ui:473
 msgid "Open links in Liferea's _window."
-msgstr "在 Liferea 的視窗開啟連結(_W)"
+msgstr "在 Liferea 視窗中開啟連結(_W)。"
 
 #: resources/ui/prefs.ui:486
 msgid "_Never run external Javascript."
-msgstr ""
+msgstr "一律不執行外部 JavaScript(_N)。"
 
 #: resources/ui/prefs.ui:508
-#, fuzzy
 msgid "External Browser Settings"
-msgstr "<span weight=\"bold\">外部瀏覽器設定</span>"
+msgstr "外部瀏覽器設定"
 
 #: resources/ui/prefs.ui:522
 msgid "_Browser:"
-msgstr "瀏覽器(_B):"
+msgstr "瀏覽器(_B)："
 
 #: resources/ui/prefs.ui:534
-#, fuzzy
 msgid "_Manual:"
-msgstr "手動"
+msgstr "手動設定(_M)："
 
 #: resources/ui/prefs.ui:578
 msgid "Browser"
@@ -1536,93 +1228,78 @@ msgstr "瀏覽器"
 
 #: resources/ui/prefs.ui:594
 msgid "HTTP Proxy Server"
-msgstr ""
+msgstr "HTTP 代理伺服器"
 
 #: resources/ui/prefs.ui:609
 msgid "_Auto Detect (GNOME or environment)"
-msgstr ""
+msgstr "自動偵測（GNOME 或環境設定）(_A)"
 
 #: resources/ui/prefs.ui:622
-#, fuzzy
 msgid "_No Proxy"
-msgstr "代理伺服器"
+msgstr "不使用代理伺服器(_N)"
 
 #: resources/ui/prefs.ui:636
 msgid "Proxy"
 msgstr "代理伺服器"
 
 #: resources/ui/prefs.ui:654
-#, fuzzy
 msgid "Privacy Settings"
-msgstr "<span weight=\"bold\">饋流顯示設定</span>"
+msgstr "隱私權設定"
 
 #: resources/ui/prefs.ui:669
 msgid "Tell websites that I do _not want to be tracked."
-msgstr ""
+msgstr "告知網站不要追蹤我的活動(_N)。"
 
 #: resources/ui/prefs.ui:682
 msgid "Tell websites not to _sell or share my data."
-msgstr ""
+msgstr "告知網站不要出售或分享我的資料(_S)。"
 
 #: resources/ui/prefs.ui:697
 msgid "_Intelligent Tracking Prevention. "
-msgstr ""
+msgstr "智慧型追蹤防護(_I)。 "
 
 #: resources/ui/prefs.ui:705
 msgid ""
-"This enables the WebKit feature described <a href=\"https://webkit.org/"
-"tracking-prevention/\">here</a>."
+"This enables the WebKit feature described <a "
+"href=\"https://webkit.org/tracking-prevention/\">here</a>."
 msgstr ""
+"啟用<a href=\"https://webkit.org/tracking-prevention/\">此頁面</a>所述的 WebKit 功能。"
 
 #: resources/ui/prefs.ui:721
 msgid "Privacy"
-msgstr ""
+msgstr "隱私權"
 
 #: resources/ui/prefs.ui:767
 msgid "Plugins"
-msgstr ""
-
-#: resources/ui/properties.ui:23
-msgid "Subscription Properties"
-msgstr "訂閱屬性"
+msgstr "外掛程式"
 
 #: resources/ui/properties.ui:48
-#, fuzzy
 msgid "Feed _Name"
-msgstr "饋流名稱(_N):"
+msgstr "訂閱來源名稱(_N)"
 
 #: resources/ui/properties.ui:84
-#, fuzzy
 msgid "Update _Interval"
-msgstr "/更新目錄(_U)"
+msgstr "更新間隔(_I)"
 
 #: resources/ui/properties.ui:101
 msgid "_Use global default update interval."
-msgstr "使用預設更新週期(_U)"
+msgstr "使用全域預設更新間隔(_U)。"
 
 #: resources/ui/properties.ui:114
 msgid "_Feed specific update interval of"
-msgstr "指定該饋流的更新週期：(不使用預設值)"
+msgstr "此訂閱來源的更新間隔(_F)"
 
 #: resources/ui/properties.ui:155
 msgid "_Don't update this feed automatically."
-msgstr "不自動更新本饋流(_D)"
+msgstr "不自動更新此訂閱來源(_D)。"
 
 #: resources/ui/properties.ui:167
 msgid "This feed provider suggests an update interval of %d minutes."
-msgstr "饋流供應者建議更新週期為 %d 分鐘"
+msgstr "此訂閱來源的提供者建議每 %d 分鐘更新一次。"
 
 #: resources/ui/properties.ui:188
 msgid "General"
 msgstr "一般"
-
-#: resources/ui/properties.ui:205
-msgid "Feed Source"
-msgstr "饋流來源"
-
-#: resources/ui/properties.ui:219
-msgid "Source Type:"
-msgstr "來源類型:"
 
 #: resources/ui/properties.ui:245
 msgid "_Command"
@@ -1630,43 +1307,29 @@ msgstr "指令(_C)"
 
 #: resources/ui/properties.ui:257
 msgid "_Local File"
-msgstr "本地檔案(_L)"
+msgstr "本機檔案(_L)"
 
 #: resources/ui/properties.ui:268 resources/ui/properties.ui:354
 msgid "Select File..."
-msgstr "選擇檔案..."
-
-#: resources/ui/properties.ui:278
-msgid "_Source:"
-msgstr "來源:(_S)"
+msgstr "選取檔案…"
 
 #: resources/ui/properties.ui:302
 msgid "Use conversion _filter"
 msgstr "使用轉換篩選器(_F)"
 
 #: resources/ui/properties.ui:314
-#, fuzzy
 msgid ""
 "Liferea can use external filter scripts in order to access feeds and "
 "directories in non-supported formats."
-msgstr "Liferea 可以使用額外的過濾外掛模組來存取不支援的格式。細節請查閱文件。"
+msgstr "Liferea 可使用外部篩選指令碼，存取不支援格式的訂閱來源與目錄。"
 
 #: resources/ui/properties.ui:332
 msgid "Convert _using:"
-msgstr "使用以下工具轉換：(_U)"
+msgstr "使用以下工具轉換(_U)："
 
 #: resources/ui/properties.ui:374
-#, fuzzy
 msgid "Source"
-msgstr "來源:"
-
-#: resources/ui/properties.ui:391
-msgid ""
-"The cache setting controls if the contents of feeds are saved when Liferea "
-"exits. Marked items are always saved to the cache."
-msgstr ""
-"快取設定可於退出 Liferea 時控制儲存的饋流內容，已標記的項目將永久儲存於快取"
-"中。"
+msgstr "來源"
 
 #: resources/ui/properties.ui:405
 msgid "_Default cache settings"
@@ -1674,1577 +1337,377 @@ msgstr "預設快取設定(_D)"
 
 #: resources/ui/properties.ui:417
 msgid "Di_sable cache"
-msgstr "取消快取(_S)"
+msgstr "停用快取(_S)"
 
 #: resources/ui/properties.ui:429
 msgid "_Unlimited cache"
-msgstr "無限制快取(_U)"
+msgstr "不限制快取大小(_U)"
 
 #: resources/ui/properties.ui:441
-#, fuzzy
 msgid "_Number of items to save:"
-msgstr "Liferea 退出時單一饋流最多儲存項目數: (_N)"
+msgstr "要儲存的文章數(_N)："
 
 #: resources/ui/properties.ui:468
 msgid "Archive"
-msgstr ""
+msgstr "封存"
 
 #: resources/ui/properties.ui:486
 msgid "Use HTTP _authentication"
-msgstr "使用 HTTP 認證(_A)"
+msgstr "使用 HTTP 身分驗證(_A)"
 
 #: resources/ui/properties.ui:497
 msgid "_Don't use proxy for download"
-msgstr ""
+msgstr "下載時不使用代理伺服器(_D)"
 
 #: resources/ui/properties.ui:567
-#, fuzzy
 msgid "Download"
-msgstr "下載方式：(_D)"
+msgstr "下載"
 
 #: resources/ui/properties.ui:585
 msgid "_Automatically download all enclosures of this feed."
-msgstr ""
+msgstr "自動下載此訂閱來源的所有附件(_A)。"
 
 #: resources/ui/properties.ui:596
 msgid "Auto-_load item link in configured browser when selecting articles."
-msgstr ""
+msgstr "選取文章時，自動以設定的瀏覽器載入其連結(_L)。"
 
 #: resources/ui/properties.ui:607
-#, fuzzy
 msgid "Ignore _comment feeds for this subscription."
-msgstr "開啟選擇訂閱的屬性設定視窗"
+msgstr "忽略此訂閱的留言訂閱來源(_C)。"
 
 #: resources/ui/properties.ui:618
-#, fuzzy
 msgid "_Mark downloaded items as read."
-msgstr "全部標示為已讀(_M)"
+msgstr "將下載的文章標示為已讀(_M)。"
 
 #: resources/ui/properties.ui:629
 msgid "Extract full content from HTML5 and Google AMP"
-msgstr ""
+msgstr "從 HTML5 與 Google AMP 擷取完整內容"
 
 #: resources/ui/properties.ui:642
 msgid "Advanced"
-msgstr ""
-
-#: resources/ui/reedah_source.ui:7
-msgid "Add Reedah Account"
-msgstr ""
-
-#: resources/ui/reedah_source.ui:23
-msgid "Please enter your Reedah account settings."
-msgstr ""
-
-#: resources/ui/rename_node.ui:9
-#, fuzzy
-msgid "Rename"
-msgstr "重新命名目錄"
-
-#: resources/ui/rename_node.ui:25
-#, fuzzy
-msgid "_New Name:"
-msgstr "名稱：(_N)"
+msgstr "進階"
 
 #: resources/ui/search_folder.ui:9
-#, fuzzy
 msgid "Search Folder Properties"
-msgstr "虛擬目錄屬性"
+msgstr "搜尋資料夾屬性"
 
 #: resources/ui/search_folder.ui:30
-#, fuzzy
 msgid "Search _Name:"
-msgstr "饋流名稱(_N):"
+msgstr "搜尋名稱(_N)："
 
 #: resources/ui/search_folder.ui:45
-#, fuzzy
 msgid "Search Rules"
-msgstr "搜尋所有饋流"
+msgstr "搜尋規則"
 
 #: resources/ui/search_folder.ui:81
 msgid "Rule Matching"
-msgstr ""
+msgstr "規則比對"
 
 #: resources/ui/search_folder.ui:96 resources/ui/search.ui:49
 msgid "A_ny Rule Matches"
-msgstr ""
+msgstr "符合任一規則(_N)"
 
 #: resources/ui/search_folder.ui:104 resources/ui/search.ui:57
 msgid "_All Rules Must Match"
-msgstr ""
+msgstr "必須符合所有規則(_A)"
 
 #: resources/ui/search_folder.ui:114
-#, fuzzy
 msgid "Hide read items"
-msgstr "隱藏閱讀過的項目(_H)"
+msgstr "隱藏已讀文章"
 
 #: resources/ui/search.ui:9
-#, fuzzy
 msgid "Advanced Search"
-msgstr "Feedster 搜尋"
+msgstr "進階搜尋"
 
 #: resources/ui/search.ui:26
 msgid "Find items that meet the following criteria"
-msgstr ""
+msgstr "搜尋符合下列條件的文章"
 
 #: resources/ui/search.ui:100 resources/ui/update_monitor.ui:111
 msgid "Close"
-msgstr ""
+msgstr "關閉"
 
 #: resources/ui/search.ui:113
 msgid "Find"
-msgstr ""
-
-#: resources/ui/simple_subscription.ui:26
-#, fuzzy
-msgid "Feed _Source"
-msgstr "饋流來源"
-
-#: resources/ui/simple_subscription.ui:41
-msgid ""
-"Enter a website location to use feed autodiscovery or in case you know it "
-"the exact feed location."
-msgstr ""
-
-#: resources/ui/simple_subscription.ui:88
-msgid "_Advanced..."
-msgstr ""
-
-#: resources/ui/theoldreader_source.ui:7
-msgid "Add TheOldReader Account"
-msgstr ""
-
-#: resources/ui/theoldreader_source.ui:22
-msgid "Please enter your TheOldReader account settings."
-msgstr ""
-
-#: resources/ui/ttrss_source.ui:7
-msgid "Add Tiny Tiny RSS Account"
-msgstr ""
-
-#: resources/ui/ttrss_source.ui:22
-msgid "Please enter your TinyTinyRSS account settings."
-msgstr ""
-
-#: resources/ui/ttrss_source.ui:63
-#, fuzzy
-msgid "_Server URL"
-msgstr "伺服器端的錯誤"
-
-#: resources/ui/ttrss_source.ui:87
-#, fuzzy
-msgid "_Username"
-msgstr "使用者名稱:"
+msgstr "搜尋"
 
 #: resources/ui/update_monitor.ui:10
-#, fuzzy
 msgid "Update Monitor"
-msgstr "/更新目錄(_U)"
+msgstr "更新監視器"
 
-#: resources/ui/update_monitor.ui:66
-msgid "_Pending Requests"
-msgstr ""
+#: src/plugins/trayicon/trayicon.c:269
+msgid "Minimize to tray on close"
+msgstr "關閉時最小化至系統匣"
 
-#: resources/ui/update_monitor.ui:81
-#, fuzzy
-msgid "_Downloading Now"
-msgstr "附件下載中"
-
-#: resources/ui/update_monitor.ui:104
-msgid "Stop All"
-msgstr ""
-
-#, fuzzy
-#~ msgid "HeOdlines"
-#~ msgstr "標題"
-
-#, fuzzy
-#~ msgid "Read articles when offline"
-#~ msgstr "Lifeare 現為離線模式"
-
-#, fuzzy
-#~ msgid "Synchronizes with Reedah"
-#~ msgstr "<span weight=\"bold\">饋流名稱</span>"
-
-#, fuzzy
-#~ msgid "Synchronizes with TinyTinyRSS"
-#~ msgstr "<span weight=\"bold\">饋流名稱</span>"
-
-#, fuzzy
-#~ msgid "Preferences window"
-#~ msgstr "偏好設定"
-
-#, fuzzy
-#~ msgid "Add various feed sources"
-#~ msgstr "新增目錄到餽流列表中。"
-
-#, fuzzy
-#~ msgid "New search folder rule to match podcasts"
-#~ msgstr "新增目錄到餽流列表中。"
-
-#, fuzzy
-#~ msgid "New search folder rule to match headline authors"
-#~ msgstr "新增目錄到餽流列表中。"
-
-#, fuzzy
-#~ msgid "New hot key Ctrl-D for 'Open in External Browser'"
-#~ msgstr "<span weight=\"bold\">外部瀏覽器設定</span>"
-
-#, fuzzy
-#~ msgid "Liferea Feed Reader"
-#~ msgstr "Lifeera 偏好"
-
-#, fuzzy
-#~ msgid "Download Plugins"
-#~ msgstr "下載方式：(_D)"
-
-#, fuzzy
-#~ msgid "Notifications"
-#~ msgstr "<span weight=\"bold\">程式狀態通知區</span>"
-
-#, fuzzy, python-format
-#~ msgid "Creating schema directory %s"
-#~ msgstr "無法建立快取目錄 %s !"
-
-#, fuzzy, python-format
-#~ msgid "Deleting '%s'"
-#~ msgstr "刪除項目中"
-
-#, fuzzy
-#~ msgid ""
-#~ "Plugin was removed. Please restart Liferea once for it to take full "
-#~ "effect!"
-#~ msgstr "<i>請重新啟動 Liferea 以使變更生效。</i>"
-
-#, fuzzy
-#~ msgid "Liferea unread icon"
-#~ msgstr "Lifeare 通知"
-
-#, fuzzy
-#~ msgid "Show / Hide"
-#~ msgstr "顯示細節"
-
-#, fuzzy
-#~ msgid "Quit"
-#~ msgstr "/離開(_Q)"
-
-#~ msgid "Quick Reference"
-#~ msgstr "快速參考"
-
-#, fuzzy
-#~ msgid "There are no unread items"
-#~ msgstr "沒有未讀項目 "
-
-#~ msgid "Deleting entry"
-#~ msgstr "刪除項目中"
-
-#, fuzzy
-#~ msgid "Content download failed! Try disabling reader mode."
-#~ msgstr "選擇下載目錄"
-
-# what's this ?
-# #: src/ui_tray.c:90
-# #, c-format
-# msgid "%d new item!"
-# msgid_plural "%d new items!"
-# msgstr[0] "%d 個新項目"
-# msgstr[1] "%d 個新項目"
-# what's this ?
-# #: src/ui_tray.c:90
-# #, c-format
-# msgid "%d new item!"
-# msgid_plural "%d new items!"
-# msgstr[0] "%d 個新項目"
-# msgstr[1] "%d 個新項目"
-#, fuzzy, c-format
-#~ msgid " (%d new)"
-#~ msgid_plural " (%d new)"
-#~ msgstr[0] "%d 個新項目"
-#~ msgstr[1] "%d 個新項目"
-
-#, fuzzy, c-format
-#~ msgid "%d unread%s"
-#~ msgid_plural "%d unread%s"
-#~ msgstr[0] "未讀"
-#~ msgstr[1] "未讀"
-
-#~ msgid "_Quick Reference"
-#~ msgstr "快速參考(_Q)"
-
-#, fuzzy
-#~ msgid "Download / Postprocessing"
-#~ msgstr "下載方式：(_D)"
-
-#~ msgid ""
-#~ "Liferea can use external filter plugins in order to access feeds and "
-#~ "directories in non-supported formats.  See the documentation for more "
-#~ "information."
-#~ msgstr ""
-#~ "Liferea 可以使用額外的過濾外掛模組來存取不支援的格式。細節請查閱文件。"
-
-#, fuzzy
-#~ msgid ""
-#~ "Note: <i>Please remember to set a reasonable refresh time. Usually it is "
-#~ "a waste of bandwidth to poll feeds more often than each hour.</i>"
-#~ msgstr ""
-#~ "註: <i>請記得輸入一個合理的更新時間，不建議每 15 分鐘更新一個每日更新的串"
-#~ "流！ 若停用自動更新請輸入週期為 0 。</i>"
-
-#, fuzzy
-#~ msgid "Toolbar Settings"
-#~ msgstr "<span weight=\"bold\">饋流顯示設定</span>"
-
-#~ msgid "Proxy _Host:"
-#~ msgstr "代理伺服器位址(_H):"
-
-#~ msgid "Proxy _Port:"
-#~ msgstr "代理伺服器埠號(_P)"
-
-#, fuzzy
-#~ msgid "Use Proxy Au_thentication"
-#~ msgstr "使用代理伺服器認證(_A)"
-
-#~ msgid "Proxy _Username:"
-#~ msgstr "代理伺服器使用者名稱(_U):"
-
-#~ msgid "Proxy Pass_word:"
-#~ msgstr "代理伺服器密碼(_W):"
-
-#, fuzzy
-#~ msgid "_Search Folder..."
-#~ msgstr "新目錄(_F)..."
-
-#~ msgid "Search All Feeds"
-#~ msgstr "搜尋所有饋流"
-
-#~ msgid ""
-#~ "Starts searching for the specified text in all feeds. The search result "
-#~ "will appear in the item list."
-#~ msgstr "開始在所有餽流搜尋指定的文字，搜尋結果將會出現在項目列表中。"
-
-#~ msgid "_Search for:"
-#~ msgstr "搜尋:(_S)"
-
-#~ msgid "Feed:"
-#~ msgstr "饋流:"
-
-#~ msgid "Source:"
-#~ msgstr "來源:"
-
-#, fuzzy
-#~ msgid "Publisher"
-#~ msgstr "發佈者"
-
-#, fuzzy
-#~ msgid "Copyright"
-#~ msgstr "版權"
-
-#, fuzzy
-#~ msgid "There was a problem when fetching this subscription!"
-#~ msgstr "讀取此訂閱時出現問題。請確認網址與終端機輸出！"
-
-#, fuzzy
-#~ msgid "1. Authentication"
-#~ msgstr "認證"
-
-#, fuzzy
-#~ msgid "2. Download"
-#~ msgstr "下載方式：(_D)"
-
-#, fuzzy
-#~ msgid "Details:"
-#~ msgstr "顯示細節"
-
-#, fuzzy
-#~ msgid "There was an error when downloading the feed source:"
-#~ msgstr "分析饋流時出現錯誤"
-
-#, fuzzy
-#~ msgid "There was an error when running the feed filter command:"
-#~ msgstr "分析饋流時出現錯誤"
-
-#, fuzzy
-#~ msgid "Folder:"
-#~ msgstr "虛擬目錄"
-
-#, fuzzy
-#~ msgid "unread headlines"
-#~ msgstr "標題"
-
-#~ msgid "Feed"
-#~ msgstr "饋流"
-
-#, fuzzy
-#~ msgid "Filed under"
-#~ msgstr "饋流快取"
-
-#, fuzzy
-#~ msgid "Author"
-#~ msgstr "作者"
-
-#, fuzzy
-#~ msgid "Creator"
-#~ msgstr "創作者"
-
-#, fuzzy
-#~ msgid "Comments"
-#~ msgstr "說明"
-
-#, fuzzy
-#~ msgid "Updating..."
-#~ msgstr "更新: \"%s\""
-
-#, fuzzy
-#~ msgid "Search Folder:"
-#~ msgstr "新目錄"
-
+#: src/actions/node_actions.c:74
 #, c-format
-#~ msgid "\"%s\" is not a valid enclosure type config file!"
-#~ msgstr "\"%s\" 不是有效的設定檔!"
+msgid "The subscription indicates not to update more often than every %g %s!"
+msgstr "此訂閱來源要求更新間隔不得短於 %g %s！"
 
-#, fuzzy, c-format
-#~ msgid ""
-#~ "Command failed: \n"
-#~ "\n"
-#~ "%s\n"
-#~ "\n"
-#~ msgstr "瀏覽器指令失敗: %s"
+#: src/node_sources/reedah_source.c:210
+msgid ""
+"Please provide your <a href='https://reedah.com'>reedah.com</a> account "
+"credentials."
+msgstr "請提供您的 <a href='https://reedah.com'>reedah.com</a> 帳號與密碼。"
 
-#, fuzzy
-#~ msgid "Adds a subscription to the feed list."
-#~ msgstr "新增訂閱到餽流列表"
+#: src/node_sources/theoldreader_source.c:247
+msgid ""
+"Please provide your <a href='https://theoldreader.com'>TheOldReader</a> "
+"account credentials."
+msgstr "請提供您的 <a href='https://theoldreader.com'>TheOldReader</a> 帳號與密碼。"
 
-#, fuzzy
-#~ msgid ""
-#~ "Marks all items of the selected feed list node / in the item list as read."
-#~ msgstr "標示所有選擇的項目或目錄下所有的項目為已讀。"
+#: src/node_sources/ttrss_source.c:346
+msgid "Please provide your TinyTinyRSS instance and credentials."
+msgstr "請提供您的 TinyTinyRSS 站台位址、帳號與密碼。"
 
-#, fuzzy
-#~ msgid "Updates all subscriptions."
-#~ msgstr "新增訂閱"
-
-#, fuzzy
-#~ msgid "Show the search dialog."
-#~ msgstr "顯示或隱藏搜尋視窗"
-
-#, fuzzy
-#~ msgid "*** No title ***"
-#~ msgstr "[無標題]"
-
-#~ msgid "Type"
-#~ msgstr "型態"
-
-#~ msgid "Program"
-#~ msgstr "程式"
-
-#, fuzzy
-#~ msgid "Downloading Content"
-#~ msgstr "附件下載中"
-
-#~ msgid "_Download using"
-#~ msgstr "下載方式：(_D)"
-
-#, fuzzy
-#~ msgid "Unable to connect to remote host"
-#~ msgstr "無法連線到遠端主機"
-
-#~ msgid "Feed not available: Server requested unsupported redirection!"
-#~ msgstr "饋流無法使用: 伺服器使用未支援的重導!"
-
-#~ msgid "Client Error"
-#~ msgstr "客戶端的錯誤"
-
-#~ msgid "Server Error"
-#~ msgstr "伺服器端的錯誤"
-
-#, fuzzy
-#~ msgid "Attachments"
-#~ msgstr "說明"
-
-#, fuzzy
-#~ msgid "Open Enclosure..."
-#~ msgstr "/開啟附件..."
-
-#, fuzzy
-#~ msgid "Save As..."
-#~ msgstr "/另存新檔為..."
-
-#, fuzzy
-#~ msgid "Copy Link Location"
-#~ msgstr "/複製連結位址(_C)"
-
-#, fuzzy
-#~ msgid "Open Enclosure"
-#~ msgstr "/開啟附件..."
-
-#, fuzzy
-#~ msgid "Open an enclosure of type:"
-#~ msgstr "下載附件型態："
-
-#~ msgid "_Browse"
-#~ msgstr "瀏覽器(_B):"
-
-#, fuzzy
-#~ msgid "_Do this automatically for enclosures like this from now on."
-#~ msgstr "從現在開始自動替檔案作同樣的處理(_D)"
-
-#, fuzzy
-#~ msgid "Downloading Enclosures"
-#~ msgstr "附件下載中"
-
-#, fuzzy
-#~ msgid "Opening Enclosures"
-#~ msgstr "/開啟附件..."
-
-#~ msgid "Enclosures"
-#~ msgstr "附件"
-
-#, fuzzy
-#~ msgid "Print debugging messages when entering/leaving functions"
-#~ msgstr "  --debug-trace    印出 entering/leaving 函式除錯訊息"
-
-#, fuzzy
-#~ msgid "Print verbose debugging messages"
-#~ msgstr "  --debug-verbose  印出繁瑣除錯訊息"
-
-#, fuzzy
-#~ msgid "_Normal View"
-#~ msgstr "本地檔案(_L)"
-
-#, fuzzy
-#~ msgid "_Wide View"
-#~ msgstr "檢視項目(_V)"
-
-#, fuzzy
-#~ msgid "RSS feed reader"
-#~ msgstr "饋流快取"
-
-#, fuzzy
-#~ msgid "Synchronizes with TheOldReader"
-#~ msgstr "<span weight=\"bold\">饋流名稱</span>"
-
-#, fuzzy
-#~ msgid "Synchronizes with InoReader"
-#~ msgstr "<span weight=\"bold\">饋流名稱</span>"
-
+#: src/net.c:321
 #, c-format
-#~ msgid "\"%s\" updated..."
-#~ msgstr "\"%s\" 更新中"
-
-#, fuzzy
-#~ msgid ""
-#~ "The last update of this subscription failed!<br/><b>HTTP error code "
-#~ "<xsl:value-of select=\"httpErrorCode\"/>: <xsl:value-of "
-#~ "select=\"httpError\"/></b>"
-#~ msgstr "更新此訂閱失敗!<br><b>HTTP 錯誤碼 %d: %s</b>"
-
-#, fuzzy
-#~ msgid "Parser Error Details"
-#~ msgstr "顯示細節"
-
-#~ msgid "There were errors while filtering this feed!"
-#~ msgstr "過濾該饋流時出現錯誤"
-
-#, fuzzy
-#~ msgid "Filter Error Details"
-#~ msgstr "顯示細節"
-
-#, fuzzy
-#~ msgid ""
-#~ "<p>Could not detect the type of this feed! Please check if the source "
-#~ "really points to a resource provided in one of the supported syndication "
-#~ "formats!</p>XML Parser Output:<br /><div class='xmlparseroutput'>"
-#~ msgstr "<p>無法偵測此饋流類型! 請確認網址指向已支援的正確餽流來源!</p>%s"
-
-#, fuzzy
-#~ msgid "Could not determine the feed type."
-#~ msgstr "<p>無法找到 RDF 標頭!</p>"
-
-#~ msgid "Gone. Resource doesn't exist. Please unsubscribe!"
-#~ msgstr "完了。資源不存在。請取消訂閱!"
-
-#~ msgid "Updating \"%s\""
-#~ msgstr "更新: \"%s\""
-
-#, fuzzy
-#~ msgid "XML error while reading feed! Feed \"%s\" could not be loaded!"
-#~ msgstr "<p>讀入饋流時出現 XML 錯誤! 饋流 \"%s\" 無法載入!</p>"
-
-#, fuzzy
-#~ msgid "Combined View"
-#~ msgstr "啟動摘要模式(_C)"
-
-#~ msgid "_Disable Javascript."
-#~ msgstr "停止使用 Javascript (_D)"
-
-#~ msgid "GUI"
-#~ msgstr "圖形使用者介面"
-
-#, fuzzy
-#~ msgid "Cancel All"
-#~ msgstr "更新全部(_A)"
-
-#, fuzzy
-#~ msgid "Updating favicon for \"%s\""
-#~ msgstr "更新饋流 \"%s\" 的圖示"
-
-#~ msgid "Marks read every item of every subscription."
-#~ msgstr "標示每個訂閱的所有項目為已讀"
-
-#~ msgid "Imports an OPML feed list."
-#~ msgstr "匯入 OPML 格式饋流列表"
-
-#, fuzzy
-#~ msgid "Exports the feed list as OPML."
-#~ msgstr "匯出 OPML 格式饋流列表"
-
-#~ msgid "Removes all items of the currently selected feed."
-#~ msgstr "移除現選擇饋流的所有項目。"
-
-#~ msgid "Increases the text size of the item view."
-#~ msgstr "放大項目顯示視窗字型大小"
-
-#~ msgid "Decreases the text size of the item view."
-#~ msgstr "縮小項目顯示視窗字型大小"
-
-#, fuzzy
-#~ msgid "Edit Preferences."
-#~ msgstr "編輯偏好設定。"
-
-#~ msgid "View a list of all Liferea shortcuts."
-#~ msgstr "檢視所有捷徑的列表"
-
-#~ msgid "View the FAQ for this application."
-#~ msgstr "檢視本應用程式的 FAQ 文件"
-
-#~ msgid "Shows an about dialog."
-#~ msgstr "顯示關於對話視窗"
-
-#, fuzzy
-#~ msgid "_Combined View"
-#~ msgstr "啟動摘要模式(_C)"
-
-#, fuzzy
-#~ msgid "Hide feeds with no unread items."
-#~ msgstr "沒有未讀項目 "
-
-#, fuzzy
-#~ msgid "Adds a folder to the feed list."
-#~ msgstr "新增目錄到餽流列表中。"
-
-#, fuzzy
-#~ msgid "Adds a new news bin."
-#~ msgstr "新增訂閱"
-
-#~ msgid ""
-#~ "Updates the selected subscription or all subscriptions of the selected "
-#~ "folder."
-#~ msgstr "更新選擇的訂閱項目或目錄下的所有訂閱項目。"
-
-#~ msgid "Opens the property dialog for the selected subscription."
-#~ msgstr "開啟選擇訂閱的屬性設定視窗"
-
-#~ msgid "Removes the selected subscription."
-#~ msgstr "移除選擇的訂閱項目。"
-
-#~ msgid "Toggles the read status of the selected item."
-#~ msgstr "切換選擇項目的閱讀狀態。"
-
-#~ msgid "Toggles the flag status of the selected item."
-#~ msgstr "切換選擇項目的狀態。"
-
-#~ msgid "Removes the selected item."
-#~ msgstr "移除選擇的項目。"
-
-#, fuzzy
-#~ msgid "Launches the item's link in a new Liferea browser tab."
-#~ msgstr "在設定瀏覽器中載入此項目連結。"
-
-#, fuzzy
-#~ msgid "Launches the item's link in the Liferea item pane."
-#~ msgstr "在設定瀏覽器中載入此項目連結。"
-
-#, fuzzy
-#~ msgid "Launches the item's link in the configured external browser."
-#~ msgstr "在設定瀏覽器中載入此項目連結。"
-
-#~ msgid "_Work Offline"
-#~ msgstr "離線瀏覽(_W)"
-
-#, fuzzy
-#~ msgid "_Update All"
-#~ msgstr "/更新全部(_U)"
-
-#, fuzzy
-#~ msgid "InoReader"
-#~ msgstr "饋流快取"
-
-#~ msgid ""
-#~ "Note: <i>The username and password will be saved to your Liferea feedlist "
-#~ "file without using encryption.</i>"
-#~ msgstr "注: <i>帳號跟密碼會以明碼存於您的 Liferea 饋流列表檔案。</i>"
-
-#, fuzzy
-#~ msgid "View Headlines"
-#~ msgstr "標題瀏覽器(_V)"
-
-#, fuzzy
-#~ msgid "Feed Name"
-#~ msgstr "饋流名稱(_N):"
-
-#, fuzzy
-#~ msgid "Liferea, the Linux Feed Reader"
-#~ msgstr "Lifeera 偏好"
-
-#, fuzzy
-#~ msgid "_Open Link In Browser"
-#~ msgstr "/開啟連結(_L)"
-
-#, fuzzy
-#~ msgid "_Open Link In External Browser"
-#~ msgstr "/開啟連結(_L)"
-
-#~ msgid "enter any search string you want"
-#~ msgstr "輸入您想搜尋的任何字串"
-
-#~ msgid "Maximal _Number Of Result Items:"
-#~ msgstr "最大搜尋結果數量:(_N)"
-
-#, fuzzy
-#~ msgid ""
-#~ "Note: Liferea will generate a feed subscription which is used to query "
-#~ "the search engine results for the specified search string. You can keep "
-#~ "this feed permanently and update it like any other subscription."
-#~ msgstr ""
-#~ "註: Liferea 將產生一個於 Feedster 查詢特定字串的饋流訂閱。您可以永久保留此"
-#~ "訂閱，並如同其他訂閱一般更新。"
-
-#~ msgid "Liferea is now online"
-#~ msgstr "Liferea 現為線上模式。"
-
-#, fuzzy
-#~ msgid "Work Offline"
-#~ msgstr "離線瀏覽(_W)"
-
-#~ msgid "Liferea is now offline"
-#~ msgstr "Lifeare 現為離線模式"
-
-#, fuzzy
-#~ msgid "Work Online"
-#~ msgstr "離線瀏覽(_W)"
-
-#~ msgid "This option allows you to disable subscription updating."
-#~ msgstr "本選項允許你抑制訂閱項目的更新"
-
-#~ msgid "Browser default"
-#~ msgstr "瀏覽器預設"
-
-#~ msgid "Existing window"
-#~ msgstr "現行視窗"
-
-#~ msgid "New window"
-#~ msgstr "新視窗"
-
-#~ msgid "New tab"
-#~ msgstr "新分頁"
-
-#, fuzzy
-#~ msgid "AOL Reader"
-#~ msgstr "饋流快取"
-
-#~ msgid "_Open link in:"
-#~ msgstr "開啟連結於(_O):"
-
-#, fuzzy
-#~ msgid "No comments yet."
-#~ msgstr "說明"
-
-#, fuzzy
-#~ msgid "Liferea - Linux Feed Reader"
-#~ msgstr "Lifeera 偏好"
-
-#, fuzzy
-#~ msgid ""
-#~ "<p>Welcome to <b>Liferea</b>, a desktop news aggregator for online news "
-#~ "feeds.</p><p>You can add new subscriptions <ul><li>From main menu "
-#~ "'Subscription' -&gt; 'New Subscription'</li><li>By dropping feed links "
-#~ "into the subscription list</li><li>By right clicking links and choosing "
-#~ "'Subscribe' within Liferea</li></ul></p>"
-#~ msgstr ""
-#~ "liferea.png\"></td><td><h3>Liferea - Linux 餽流閱讀程式</h3></td></"
-#~ "tr><tr><td colspan=2><p>歡迎使用 <b>Liferea</b>！這是一個桌用新聞匯集器。"
-#~ "</p><p>左邊的窗格包含了你所有訂閱的列表，如果想新增訂閱，請在選單按下 [餽"
-#~ "流] &gt; 新增訂閱；而如果要瀏覽內文，在標題點選後，即會出現在右側窗格。</"
-#~ "p></tr></table></div"
-
-# what's this ?
-# #: src/ui_tray.c:90
-# #, c-format
-# msgid "%d new item!"
-# msgid_plural "%d new items!"
-# msgstr[0] "%d 個新項目"
-# msgstr[1] "%d 個新項目"
-# what's this ?
-# #: src/ui_tray.c:90
-# #, c-format
-# msgid "%d new item!"
-# msgid_plural "%d new items!"
-# msgstr[0] "%d 個新項目"
-# msgstr[1] "%d 個新項目"
-#~ msgid "%d new item"
-#~ msgid_plural "%d new items"
-#~ msgstr[0] "%d 個新項目"
-#~ msgstr[1] "%d 個新項目"
-
-# what's this ?
-# #: src/ui_tray.c:90
-# #, c-format
-# msgid "%d new item!"
-# msgid_plural "%d new items!"
-# msgstr[0] "%d 個新項目"
-# msgstr[1] "%d 個新項目"
-# what's this ?
-# #: src/ui_tray.c:90
-# #, c-format
-# msgid "%d new item!"
-# msgid_plural "%d new items!"
-# msgstr[0] "%d 個新項目"
-# msgstr[1] "%d 個新項目"
-#~ msgid "No new items"
-#~ msgstr "無新項目。"
-
-# what's this ?
-# #: src/ui_tray.c:90
-# #, c-format
-# msgid "%d new item!"
-# msgid_plural "%d new items!"
-# msgstr[0] "%d 個新項目"
-# msgstr[1] "%d 個新項目"
-# what's this ?
-# #: src/ui_tray.c:90
-# #, c-format
-# msgid "%d new item!"
-# msgid_plural "%d new items!"
-# msgstr[0] "%d 個新項目"
-# msgstr[1] "%d 個新項目"
-#~ msgid ""
-#~ "%s\n"
-#~ "%d unread item"
-#~ msgid_plural ""
-#~ "%s\n"
-#~ "%d unread items"
-#~ msgstr[0] ""
-#~ "%s\n"
-#~ "%d 個未讀項目"
-#~ msgstr[1] ""
-#~ "%s\n"
-#~ "%d 個未讀項目"
-
-# what's this ?
-# #: src/ui_tray.c:90
-# #, c-format
-# msgid "%d new item!"
-# msgid_plural "%d new items!"
-# msgstr[0] "%d 個新項目"
-# msgstr[1] "%d 個新項目"
-# what's this ?
-# #: src/ui_tray.c:90
-# #, c-format
-# msgid "%d new item!"
-# msgid_plural "%d new items!"
-# msgstr[0] "%d 個新項目"
-# msgstr[1] "%d 個新項目"
-#~ msgid ""
-#~ "%s\n"
-#~ "No unread items"
-#~ msgstr ""
-#~ "%s\n"
-#~ "沒有未讀的項目"
-
-#~ msgid "Invalid Atom feed: unknown author"
-#~ msgstr "不正確的 Atom 餽流: 未知的作者"
-
-#, fuzzy
-#~ msgid "This feed does not exist anymore!"
-#~ msgstr "此項目沒有連結!"
-
-#, fuzzy
-#~ msgid "_Enforce popup notification for this subscription."
-#~ msgstr "開啟選擇訂閱的屬性設定視窗"
-
-#~ msgid "Show a _popup window with new headlines."
-#~ msgstr "以跳出視窗顯示新標題"
-
-#~ msgid "Show a status _icon in the notification area (system tray)."
-#~ msgstr "在程式狀態通知區中顯示狀態圖示 (亦稱為系統列) (_i)"
-
-#, fuzzy
-#~ msgid "Launch Item In _Tab"
-#~ msgstr "/開啟瀏覽器項目(_L)"
-
-#, fuzzy
-#~ msgid "_Launch Item In Browser"
-#~ msgstr "/開啟瀏覽器項目(_L)"
-
-#, fuzzy
-#~ msgid "Copy Item _URL to Clipboard"
-#~ msgstr "/複製項目的 URL 到剪貼簿(_U)"
-
-#~ msgid "comments"
-#~ msgstr "說明"
-
-#, fuzzy
-#~ msgid "Download finished."
-#~ msgstr "下載方式：(_D)"
-
-#~ msgid ""
-#~ "_Manual:\n"
-#~ "(%s for URL)"
-#~ msgstr ""
-#~ "手動(_M):\n"
-#~ "(%s 是網址)"
-
-#~ msgid "_Save downloads in"
-#~ msgstr "將下載存於...(_S)"
-
-#~ msgid "Downloading Enclosure"
-#~ msgstr "附件下載中"
-
-#~ msgid ""
-#~ "Jumps to the next unread item. If necessary selects the next feed with "
-#~ "unread items."
-#~ msgstr "跳到下筆未讀項目。必要時會跳到下筆饋流中的未讀項目。"
-
-#, fuzzy
-#~ msgid "Print debugging messages for the plugin loading"
-#~ msgstr "  --debug-cache    印出處理快取時的除錯訊息"
-
-#, fuzzy
-#~ msgid "Update status"
-#~ msgstr "標籤狀態"
-
-#, fuzzy
-#~ msgid "was updated"
-#~ msgstr "\"%s\" 更新中"
-
-#, fuzzy
-#~ msgid "was not updated"
-#~ msgstr "內容最後更新"
-
-#~ msgid "The orientation of the tray."
-#~ msgstr "系統匣的方位"
-
-#, fuzzy
-#~ msgid "Search With ..."
-#~ msgstr "使用 Feedster 搜尋(_F)..."
-
-#, fuzzy
-#~ msgid "%d Search Result for \"%s\""
-#~ msgid_plural "%d Search Results for \"%s\""
-#~ msgstr[0] "搜尋 \"%s\""
-#~ msgstr[1] "搜尋 \"%s\""
-
-#, fuzzy
-#~ msgid "Count"
-#~ msgstr "關於"
-
-#~ msgid "You have to select a feed entry"
-#~ msgstr "您必須選擇一饋流項目!"
-
-#~ msgid "<i>(empty)</i>"
-#~ msgstr "<i>(空)</i>"
-
-#~ msgid "_Properties..."
-#~ msgstr "屬性(_P)..."
-
-#, fuzzy
-#~ msgid "Update out-dated feeds"
-#~ msgstr "更新所有饋流"
-
-#, fuzzy
-#~ msgid "Force update of all feeds"
-#~ msgstr "更新所有饋流"
-
-#, fuzzy
-#~ msgid "startup"
-#~ msgstr "於啟動時(_S):"
-
-#, fuzzy
-#~ msgid "feed updated"
-#~ msgstr "\"%s\" 更新中"
-
-#, fuzzy
-#~ msgid "feed added"
-#~ msgstr "饋流快取"
-
-#, fuzzy
-#~ msgid "item selected"
-#~ msgstr "刪除所選擇的(_S)"
-
-#, fuzzy
-#~ msgid "feed selected"
-#~ msgstr "刪除所選擇的(_S)"
-
-#, fuzzy
-#~ msgid "item unselected"
-#~ msgstr "未選擇項目!"
-
-#, fuzzy
-#~ msgid "feed unselected"
-#~ msgstr "刪除所選擇的(_S)"
-
-#, fuzzy
-#~ msgid "No script selected!"
-#~ msgstr "未選擇項目!"
-
-#, fuzzy
-#~ msgid "Create a new search feed."
-#~ msgstr "創造一個 Feedster 搜尋饋流"
-
-#, fuzzy
-#~ msgid "Liferea is unable to display this item's content."
-#~ msgstr "無法顯示該項目的內容"
-
-#, fuzzy
-#~ msgid "<p><a href=\"%s\">View this item's content.</a></p>"
-#~ msgstr "<p><a href=\"%s\">檢視該項目的內文</a></p>"
-
-#~ msgid "feedlist.opml"
-#~ msgstr "feedlist.opml"
-
-#~ msgid "<b>Feed Source</b>"
-#~ msgstr "<b>饋流來源</b>"
-
-#, fuzzy
-#~ msgid "<b>Hook</b>"
-#~ msgstr "<b>規則</b>"
-
-#, fuzzy
-#~ msgid "<b>Registered Scripts</b>"
-#~ msgstr "<b>饋流來源</b>"
-
-#~ msgid ""
-#~ "<i>This option can cause significant delays when loading folders "
-#~ "containing many feeds.</i>"
-#~ msgstr "<i>本選項可能會在載入含有大量饋流的目錄時，導致嚴重遲緩的現象。</i>"
-
-#~ msgid "<span weight=\"bold\">Downloading Enclosures</span>"
-#~ msgstr "<span weight=\"bold\">下載附件</span>"
-
-#~ msgid "<span weight=\"bold\">Feed Cache Handling</span>"
-#~ msgstr "<span weight=\"bold\">饋流快取處理</span>"
-
-#~ msgid "<span weight=\"bold\">Feed Name</span>"
-#~ msgstr "<span weight=\"bold\">饋流名稱</span>"
-
-#~ msgid "<span weight=\"bold\">Feed Update Settings</span>"
-#~ msgstr "<span weight=\"bold\">饋流更新設定</span>"
-
-#~ msgid "<span weight=\"bold\">HTTP Proxy Server</span>"
-#~ msgstr "<span weight=\"bold\">HTTP 代理伺服器</span>"
-
-#~ msgid "<span weight=\"bold\">Opening Enclosures</span>"
-#~ msgstr "<span weight=\"bold\">開啟附件</span>"
-
-#~ msgid "<span weight=\"bold\">Reading Headlines</span>"
-#~ msgstr "<span weight=\"bold\">檢視標題</span>"
-
-#, fuzzy
-#~ msgid "<span weight=\"bold\">Toolbar Settings</span>"
-#~ msgstr "<span weight=\"bold\">選單設定</span>"
-
-#~ msgid "<span weight=\"bold\">Update Interval</span>"
-#~ msgstr "<span weight=\"bold\">更新週期</span>"
-
-#, fuzzy
-#~ msgid "<span weight=\"bold\">Web Integration</span>"
-#~ msgstr "<span weight=\"bold\">更新週期</span>"
-
-#~ msgid "At _startup:"
-#~ msgstr "於啟動時(_S):"
-
-#, fuzzy
-#~ msgid "Attention Profile"
-#~ msgstr "認證失敗！"
-
-#, fuzzy
-#~ msgid "Create new script"
-#~ msgstr "新增訂閱"
-
-#, fuzzy
-#~ msgid "Exec Command"
-#~ msgstr "指令(_C)"
-
-#~ msgid ""
-#~ "Unexpected end of character sequence or corrupt UTF-8 encoding! Some "
-#~ "characters were dropped!"
-#~ msgstr "非預期的字元順序或錯誤的 UTF-8 編碼! 某些字元已毀損!"
-
-#~ msgid ""
-#~ "Error while reading cache file \"%s\" ! Cache file could not be loaded!"
-#~ msgstr "讀入快取檔案 \"%s\"時錯誤! 無法載入快取檔案!"
-
-#~ msgid ""
-#~ "<p>XML error while parsing cache file! Feed cache file \"%s\" could not "
-#~ "be loaded!</p>"
-#~ msgstr "<p>分析快取檔案時發生 XML 錯誤! 無法載入快取檔案 \"%s\"!</p>"
-
-#~ msgid "<p>\"%s\" is no valid cache file! Cannot read cache file!</p>"
-#~ msgstr "<p>\"%s\" 是無效的快取檔案! 無法讀入檔案!</p>"
-
-#~ msgid "There were errors while parsing cache file \"%s\""
-#~ msgstr "分析快取檔案 \"%s\" 時出現錯誤!"
-
-#~ msgid "Access Forbidden"
-#~ msgstr "禁用存取"
-
-#~ msgid "URL is invalid"
-#~ msgstr "URL 不合法"
-
-#~ msgid "Hostname could not be found"
-#~ msgstr "無法找到伺服器名稱"
-
-#~ msgid "Network connection was refused by the remote host"
-#~ msgstr "遠端主機拒絕網路連線"
-
-#~ msgid "Remote host did not finish sending data"
-#~ msgstr "遠端主機並未結束傳送資料"
-
-#~ msgid "Too many HTTP redirects were encountered"
-#~ msgstr "太多 HTTP 重導! 放棄。"
-
-#~ msgid "Remote host sent an invalid response"
-#~ msgstr "網站伺服器傳送了一個無效的回應"
-
-#~ msgid "Webserver's authentication method incompatible with Liferea"
-#~ msgstr "網站伺服器的認證方法與 Lifera 不相容"
-
-#~ msgid "Feed link auto discovery failed! No feed links found!"
-#~ msgstr "自動偵測饋流連結失敗! 未找到饋流連結!"
-
-#~ msgid "single item view"
-#~ msgstr "單一項目檢視"
-
-#~ msgid "_Limit cache to"
-#~ msgstr "限制快取到(_L)"
-
-#~ msgid "items."
-#~ msgstr "項目。"
-
-#~ msgid "<span weight=\"bold\">Feed Loading Settings</span>"
-#~ msgstr "<span weight=\"bold\">饋流載入設定</span>"
-
-#~ msgid "Optimize for reduced _memory usage."
-#~ msgstr "針對記憶體使用最佳化(_M)。"
-
-#~ msgid "Optimize for _speed."
-#~ msgstr "針對使用效率最佳化(_S)"
-
-#~ msgid "<span weight=\"bold\">Date Column Settings</span>"
-#~ msgstr "<span weight=\"bold\">日期欄位設定</span>"
-
-#~ msgid "Display only _time"
-#~ msgstr "只顯示時間(_T)"
-
-#~ msgid "Display _date and time"
-#~ msgstr "顯示日期與時間(_D)"
-
-#~ msgid "_User defined format:"
-#~ msgstr "使用自訂格式:(_U)"
-
-#~ msgid ""
-#~ "for expert users: specify a time format string, consult the strftime() "
-#~ "manpage for the format codes"
-#~ msgstr ""
-#~ "給專家使用者: 指定一個特定的時間格式，請參考 strftime 手冊中的格式碼"
-
-#~ msgid "Lower Right"
-#~ msgstr "右下方"
-
-#~ msgid "Upper Right"
-#~ msgstr "右上方"
-
-#~ msgid "Upper Left"
-#~ msgstr "左上方"
-
-#~ msgid "Lower Left"
-#~ msgstr "左下方"
-
-#~ msgid "<b>Popup Placement</b>"
-#~ msgstr "<b>彈跳視窗擺置</b>"
-
-#~ msgid "Show Menu _And Toolbar"
-#~ msgstr "顯示選單與工具列(_A)"
-
-#~ msgid "Show _Menu Only"
-#~ msgstr "只顯示選單(_M)"
-
-#~ msgid "Show _Toolbar Only"
-#~ msgstr "僅顯示工具列(_T)"
-
-#~ msgid ""
-#~ "<i>Liferea reuses the GNOME proxy settings. If you use GNOME you can "
-#~ "change these settings in the GNOME Control Center.</i>"
-#~ msgstr ""
-#~ "Liferea 使用 GNOME 代理伺服器設定。如果您使用 GNOME，您可以在 GNOME 控制中"
-#~ "心修改。"
-
-#~ msgid "_Enable Proxy"
-#~ msgstr "啟用代理伺服器(_E)"
-
-#~ msgid "<span color=\"blue\" underline=\"single\">Liferea Homepage</span>"
-#~ msgstr "<span color=\"blue\" underline=\"single\">Liferea 首頁</span>"
-
-#~ msgid "Contributors"
-#~ msgstr "貢獻者"
-
-#~ msgid "Translation"
-#~ msgstr "翻譯"
-
-#, fuzzy
-#~ msgid ""
-#~ "Note: Items are added to the search folder if at least one additive rule\n"
-#~ "matches. They are removed if at least one removing rule matches."
-#~ msgstr ""
-#~ "註: 如果符合任一條規則，項目將加入虛擬目錄中。如果符合任一移除規則，它們將"
-#~ "會被移除。"
-
-#~ msgid "Saves this search as a VFolder, which will appear in the feed list."
-#~ msgstr "儲存此搜尋為饋流列表上的虛擬目錄，如此一來就會出現於饋流列表。"
-
-#~ msgid "VFolder"
-#~ msgstr "虛擬目錄"
-
-#~ msgid "  --help           Print this help and exit"
-#~ msgstr "  --help           印出此訊息後退出"
-
-#~ msgid "  --debug-plugins  Print debugging messages when loading plugins"
-#~ msgstr "  --debug-plugins  印出所有分析功能的除錯訊息"
-
-#~ msgid "The --mainwindow-state argument must be given a parameter.\n"
-#~ msgstr "--mainwindow-state 選項必須指定參數。\n"
-
-#~ msgid "The --session argument must be given a parameter.\n"
-#~ msgstr "--session 選項必須指定參數。\n"
-
-#~ msgid "Liferea encountered an unknown argument: %s\n"
-#~ msgstr "Lifeare 碰到未知的參數: %s\n"
-
-#~ msgid ""
-#~ "Another copy of Liferea was found to be running. Please use it instead. "
-#~ "If there is no other copy of Liferea running, please delete the "
-#~ "\"~/.liferea/lock\" lock file."
-#~ msgstr ""
-#~ "發現另外一份 Liferea 正在執行。請使用它。如果並沒有其他 Liferea 執行中，請"
-#~ "刪除 \"~/.liferea/lock\" 檔案。"
-
-#~ msgid "does match"
-#~ msgstr "吻合"
-
-#~ msgid "does not match"
-#~ msgstr "不吻合"
-
-#~ msgid "Note: Using the subscriptions filter disables drag & drop"
-#~ msgstr "註: 使用訂閱過濾將停用拖拉功能!"
-
-#, fuzzy
-#~ msgid ""
-#~ "Sorry, I was not able to load any installed browser plugin! Try the --"
-#~ "debug-plugins option to get debug information!"
-#~ msgstr "抱歉, 無法載入任何瀏覽器模組! 請藉由 --debug-all 選項來取得除錯訊息"
-
-#~ msgid "_Program"
-#~ msgstr "程式(_P)"
-
-#~ msgid "Updates all subscriptions. This does not update OCS directories."
-#~ msgstr "立即升級所有饋流 (除了 OCS 目錄)。"
-
-#~ msgid "_Search"
-#~ msgstr "搜尋(_S)"
-
-#~ msgid "Update _Selected"
-#~ msgstr "更新選擇的饋流(_S)"
-
-#~ msgid "_Delete Selected"
-#~ msgstr "刪除選擇饋流(_D)"
-
-#~ msgid "Toggles the item list mode between condensed and normal mode."
-#~ msgstr "切換項目顯示模式為摘要模式或一般模式"
-
-#~ msgid "/Toggle _Read Status"
-#~ msgstr "/切換閱讀狀態(_R)"
-
-#~ msgid "/Toggle Item _Flag"
-#~ msgstr "/切換項目旗幟(_F)"
-
-#~ msgid "/_Next Unread Item"
-#~ msgstr "/下筆未讀項目(_N)"
-
-#~ msgid "/_Increase Text Size"
-#~ msgstr "/縮小字型(_I)"
-
-#~ msgid "/_Decrease Text Size"
-#~ msgstr "/放大字型(_D)"
-
-#~ msgid "/Toggle _Online|Offline"
-#~ msgstr "/切換線上或離線瀏覽(_O)"
-
-#~ msgid "/_Preferences..."
-#~ msgstr "/偏好設定(_P)"
-
-#~ msgid "/_Show Window"
-#~ msgstr "/顯示視窗(_S)"
-
-#~ msgid "/_Quit"
-#~ msgstr "/離開(_Q)"
-
-#~ msgid "/_New/New _Subscription..."
-#~ msgstr "/新增(_N)/新增訂閱(_S)"
-
-#, fuzzy
-#~ msgid "/_New/New _Folder..."
-#~ msgstr "/新增(_N)/新增虛擬目錄(_O)"
-
-#, fuzzy
-#~ msgid "/_New/New S_earch Folder..."
-#~ msgstr "/新增(_N)/新增虛擬目錄(_O)"
-
-#, fuzzy
-#~ msgid "/_New/New S_ource..."
-#~ msgstr "/新增(_N)/新增目錄(_O)"
-
-#~ msgid "/_Rename Folder..."
-#~ msgstr "/重新命名目錄(_R)"
-
-#~ msgid "/_Delete Folder"
-#~ msgstr "/刪除目錄(_D)"
-
-#~ msgid "/_Properties..."
-#~ msgstr "/屬性(_P)"
-
-#~ msgid "Update only feeds scheduled for updates"
-#~ msgstr "只更新預定更新的饋流"
-
-#~ msgid "Reset feed update timers (Update no feeds)"
-#~ msgstr "重置更新時間表(不更新任何饋流)"
-
-#, fuzzy
-#~ msgid "This item's content is invalid."
-#~ msgstr "該項目內文有誤"
-
-#~ msgid "Cookie for %s has expired!"
-#~ msgstr "%s 的 cookie 已失效"
-
-#, fuzzy
-#~ msgid ""
-#~ "<br />You may want to validate the feed using <a href=\"http://"
-#~ "feedvalidator.org/check.cgi?url="
-#~ msgstr ""
-#~ "你或許可考慮使用驗證餽流的工具： <a href=\"http://feedvalidator.org/"
-#~ "check.cgi?url="
-
-#~ msgid "user defined command"
-#~ msgstr "使用自訂指令"
-
-#~ msgid "Item:"
-#~ msgstr "項目:"
-
-#~ msgid "date"
-#~ msgstr "日期"
-
-#~ msgid "feed generator"
-#~ msgstr "饋流產生器"
-
-#~ msgid "contributors"
-#~ msgstr "貢獻者"
-
-#~ msgid "language"
-#~ msgstr "語言"
-
-#~ msgid "feed published on"
-#~ msgstr "饋流公佈於"
-
-#~ msgid "content last updated"
-#~ msgstr "內容最後更新"
-
-#~ msgid "managing editor"
-#~ msgstr "編輯"
-
-#~ msgid "webmaster"
-#~ msgstr "網管"
-
-#~ msgid "report errors to"
-#~ msgstr "回報錯誤給"
-
-#~ msgid "original source"
-#~ msgstr "原始來源"
-
-#~ msgid "original time"
-#~ msgstr "原始時間"
-
-#~ msgid "license"
-#~ msgstr "授權"
-
-#~ msgid "type"
-#~ msgstr "型態"
-
-#~ msgid "format"
-#~ msgstr "格式"
-
-#~ msgid "identifier"
-#~ msgstr "識別器"
-
-#~ msgid "source"
-#~ msgstr "來源"
-
-#~ msgid "vfolder"
-#~ msgstr "虛擬目錄"
-
-#, fuzzy
-#~ msgid "VFolder:"
-#~ msgstr "虛擬目錄"
-
-#~ msgid "New _VFolder..."
-#~ msgstr "新虛擬目錄(_V)..."
-
-#, fuzzy
-#~ msgid "Adds a new plugin instance to the feed list."
-#~ msgstr "新增目錄到餽流列表中。"
-
-# what's this ?
-# #: src/ui_tray.c:90
-# #, c-format
-# msgid "%d new item!"
-# msgid_plural "%d new items!"
-# msgstr[0] "%d 個新項目"
-# msgstr[1] "%d 個新項目"
-# what's this ?
-# #: src/ui_tray.c:90
-# #, c-format
-# msgid "%d new item!"
-# msgid_plural "%d new items!"
-# msgstr[0] "%d 個新項目"
-# msgstr[1] "%d 個新項目"
-#, fuzzy
-#~ msgid "%s - %d unread item"
-#~ msgid_plural "%s - %d unread items"
-#~ msgstr[0] "%d 個未讀項目"
-#~ msgstr[1] "%d 個未讀項目"
-
-#~ msgid "/_New/New F_older..."
-#~ msgstr "/新增(_N)/新增目錄(_O)"
-
-#~ msgid "New VFolder"
-#~ msgstr "新虛擬目錄"
-
-#~ msgid "<p>Could not find Atom 1.0 header!</p>"
-#~ msgstr "<p>無法找到 Atom 1.0 標頭!</p>"
-
-#~ msgid "internal OCS namespace parsing error!"
-#~ msgstr "內部 OCS 命名空間分析錯誤!"
-
-#~ msgid "no namespace handler for <%s:%s>!\n"
-#~ msgstr "無 <%s:%s> 之 namespace handler!\n"
-
-#~ msgid "<p>Could not find RDF header!</p>"
-#~ msgstr "<p>無法找到 RDF 標頭!</p>"
-
-#~ msgid "<p>Could not find OPML header!</p>"
-#~ msgstr "<p>無法找到 OPML 標頭!</p>"
-
-#~ msgid "<p>Could not find Atom/Echo/PIE header!</p>"
-#~ msgstr "<p>無法找到 Atom/Echo/PIE 標頭!</p>"
-
-#~ msgid "<p>Could not find RDF/RSS header!</p>"
-#~ msgstr "<p>無法找到 RDF/RSS 標頭!</p>"
-
-#~ msgid ""
-#~ "The included HTML <object> tag is not supported with GtkHTML2.\n"
-#~ "Included Plugins might not be displayed."
-#~ msgstr ""
-#~ "GtkHTML2 不支援 HTML <object> 標籤。\n"
-#~ "內含的外掛可能無法顯示。"
-
-#~ msgid ""
-#~ "\n"
-#~ "Trying to load the Mozilla browser module... Note that this\n"
-#~ "might not work with every Mozilla version. If you have problems\n"
-#~ "and Liferea does not start, try to set MOZILLA_FIVE_HOME to\n"
-#~ "another Mozilla installation or delete the gconf configuration\n"
-#~ "key /apps/liferea/browser-module!\n"
-#~ "\n"
-#~ msgstr ""
-#~ "\n"
-#~ "試著載入 Mozilla 瀏覽器模組... 註: 這可能無法在每個 Mozilla \n"
-#~ "版本中使用。如果您碰到問題而 Liferea 無法啟動，請試著將 \n"
-#~ "MOZILLA_FIVE_HOME 設定到另外一個 Mozilla 安裝目錄或刪除 gconf\n"
-#~ " 設定中的 /apps/liferea/browser-module!\n"
-#~ "\n"
-
-#~ msgid ""
-#~ "Failed to open HTML widget module (%s) specified in configuration!\n"
-#~ "%s\n"
-#~ msgstr ""
-#~ "無法開啟設定中的 HTML 元件模組 (%s)!\n"
-#~ "%s\n"
-
-#~ msgid "Htmlview API mismatch!"
-#~ msgstr "Htmlview API 版本不一致!"
-
-#~ msgid "Detected module is not a valid htmlview module!"
-#~ msgstr "偵測到的模組並非有效的 htmlview 模組!"
-
-#~ msgid "Available browser modules (%s):\n"
-#~ msgstr "可用的瀏覽器模組 (%s)\n"
-
-#~ msgid "Loading configured browser module (%s)!\n"
-#~ msgstr "載入已設定瀏覽器模組(%s)!\n"
-
-#~ msgid "No browser module configured!\n"
-#~ msgstr "瀏覽器模組未設定!\n"
-
-#~ msgid "trying to load browser module %s (%s)\n"
-#~ msgstr "試著載入瀏覽器模組 %s (%s)\n"
-
-#~ msgid "internal error! time conversion error! mktime failed!\n"
-#~ msgstr "內部錯誤! 時間轉換錯誤! mktime 失敗!\n"
-
-#~ msgid "Invalid ISO8601 date format! Ignoring <dc:date> information!\n"
-#~ msgstr "無效的 ISO8601 日期格式! 忽略 <dc:date> 資訊!\n"
-
-#~ msgid ""
-#~ "<p>Could not determine the feed type. Please check that it is a <a "
-#~ "href=\"http://feedvalidator.org\">valid</a> type and listed in the <a "
-#~ "href=\"https://lzone.de/liferea/supported_formats.htm\">supported "
-#~ "formats</a>.</p>"
-#~ msgstr ""
-#~ "<p>無法偵測饋流類型。請確定為 <a href=\"http://feedvalidator.org\">有效的"
-#~ "饋流類型</a>，並為 <a href=\"https://lzone.de/liferea/"
-#~ "supported_formats.htm\">支援的格式</a>。</p>"
-
-#~ msgid "Please do a search first!"
-#~ msgstr "請先執行搜尋!"
-
-#~ msgid "You must select a feed entry."
-#~ msgstr "您必須選擇一饋流項目!"
-
-#~ msgid "New Feed"
-#~ msgstr "新增饋流"
-
-#~ msgid "Next Unread"
-#~ msgstr "下筆未讀"
-
-#~ msgid "Update All"
-#~ msgstr "更新全部"
-
-#~ msgid "Viewing Mode"
-#~ msgstr "檢視模式"
-
-#~ msgid "Switches between 2 and 3 pane mode."
-#~ msgstr "在兩個與三個窗格的模式作切換"
-
-#~ msgid "A folder must be selected."
-#~ msgstr "目錄必須先選擇。"
-
-#~ msgid "URL"
-#~ msgstr "網址"
+msgid ""
+"The server '%s' is currently rate-limiting requests, Liferea will not make "
+"new requests for %d minute."
+msgid_plural ""
+"The server '%s' is currently rate-limiting requests, Liferea will not make "
+"new requests for %d minutes."
+msgstr[0] "伺服器「%s」目前限制了請求頻率，Liferea 將在 %d 分鐘內暫停傳送新請求。"
+
+#: src/net.c:363
+msgid "The source URI is invalid!"
+msgstr "來源 URI 無效！"
+
+#: src/subscription.c:139
+#, c-format
+msgid "The subscription \"%s\" has an invalid source URI!"
+msgstr "訂閱來源「%s」的來源 URI 無效！"
+
+#: src/ui/auth_dialog.c:91
+#, c-format
+msgid "Credentials requested by \"%s\" (%s):"
+msgstr "「%s」（%s）要求提供帳號與密碼："
+
+#: src/ui/feed_list_view.c:1165
+msgid "Duplicate Subscription"
+msgstr "重複訂閱"
+
+#: src/ui/item_list_view.c:860
+msgid "By _Date"
+msgstr "依日期(_D)"
+
+#: src/ui/item_list_view.c:861
+msgid "By _Title"
+msgstr "依標題(_T)"
+
+#: src/ui/item_list_view.c:862
+msgid "By _Feed"
+msgstr "依訂閱來源(_F)"
+
+#: src/ui/item_list_view.c:863
+msgid "By _Status"
+msgstr "依狀態(_S)"
+
+#: src/ui/item_list_view.c:864
+msgid "_Reverse Order"
+msgstr "反向排序(_R)"
+
+#: src/ui/item_list_view.c:865
+msgid "_Sort"
+msgstr "排序(_S)"
+
+#: src/ui/ui_common.c:110
+msgid "Delete"
+msgstr "刪除"
+
+#: src/ui/ui_common.c:143
+msgid "Error"
+msgstr "錯誤"
+
+#: src/ui/ui_common.c:164
+msgid "Note"
+msgstr "注意"
+
+#: resources/ui/auth.ui:18
+msgid "Authentication required"
+msgstr "需要驗證身分"
+
+#: resources/ui/auth.ui:27
+msgid "LABEL"
+msgstr "標籤"
+
+#: resources/ui/properties.ui:154
+msgid "Type"
+msgstr "類型"
+
+#: resources/ui/properties.ui:280
+msgid ""
+"Control how the contents of feeds are saved when Liferea exits.\n"
+"\n"
+"<b>Note:</b> Items marked \"important\" are kept forever."
+msgstr ""
+"設定 Liferea 結束時儲存訂閱來源內容的方式。\n"
+"\n"
+"<b>注意：</b>標示為「重要」的文章會永久保留。"
+
+#: resources/ui/search_folder.ui:152
+msgid "Show total number of items"
+msgstr "顯示文章總數"
+
+#: plugins/python-console.py:129
+msgid "You can access the main window through the 'shell' variable :"
+msgstr "您可以透過「shell」變數存取主視窗："
+
+#: resources/ui/force_update.ui:50
+msgid "_Force Update"
+msgstr "強制更新(_F)"
+
+#: src/node_sources/webdav_source.c:445
+msgid "WebDAV Sync"
+msgstr "WebDAV 同步"
+
+#: src/node_sources/webdav_source.c:446
+msgid ""
+"Setup a synchronization using WebDAV. Please check your WebDAV provider "
+"documentation for the exact URL."
+msgstr "設定 WebDAV 同步。請查閱 WebDAV 服務提供者的文件，確認正確的網址。"
+
+#: src/plugins/trayicon/trayicon.c:225
+msgid "Show / Hide"
+msgstr "顯示／隱藏"
+
+#. stray_menu_add_check_item (menu, _("Minimize to tray on close"),
+#. on_close_checkbox_changed, plugin);
+#. stray_menu_set_item_checked(menu, id, checked);
+#: src/plugins/trayicon/trayicon.c:228
+msgid "Quit"
+msgstr "結束"
+
+#: resources/item.xml.in:35 resources/node.xml.in:22
+msgid "Author"
+msgstr "作者"
+
+#: resources/item.xml.in:38
+msgid "Creator"
+msgstr "建立者"
+
+#: resources/item.xml.in:43
+msgid "Shared By"
+msgstr "分享者"
+
+#: resources/item.xml.in:46
+msgid "Via"
+msgstr "轉載來源"
+
+#: resources/item.xml.in:50
+msgid "Filed under:"
+msgstr "分類："
+
+#: resources/item.xml.in:58
+msgid "{{mediastarRatingavg}} ⭐ ({{mediastarRatingcount}} votes)"
+msgstr "{{mediastarRatingavg}} ⭐（{{mediastarRatingcount}} 票）"
+
+#: resources/item.xml.in:62
+msgid "{{mediaViews}} Views"
+msgstr "{{mediaViews}} 次瀏覽"
+
+#: resources/item.xml.in:65
+msgid "{{slashComments}} Comments"
+msgstr "{{slashComments}} 則留言"
+
+#: resources/item.xml.in:68
+msgid "{{mediaFavourites}} Likes"
+msgstr "{{mediaFavourites}} 個讚"
+
+#: resources/item.xml.in:107 resources/item.xml.in:109
+#: resources/item.xml.in:123
+msgid "Comments"
+msgstr "留言"
+
+#: resources/node.xml.in:25
+msgid "Publisher"
+msgstr "發行者"
+
+#: resources/node.xml.in:28
+msgid "Copyright"
+msgstr "著作權"
+
+#: resources/node.xml.in:32
+msgid "Topics:"
+msgstr "主題："
+
+#: resources/node.xml.in:43
+msgid ""
+"⛔ Unknown account type '{{node.nodeSource.type}}'! This can happen if you "
+"downgrade Liferea and this version does not support this account type yet or "
+"when support for this account type was dropped. You can 'Convert To Local "
+"Subscriptions' from the feed list context menu!"
+msgstr ""
+"⛔ 未知的帳號類型「{{node.nodeSource.type}}」！這可能是因為您將 Liferea "
+"降級，而此版本尚未支援此帳號類型，或已不再支援。您可以從訂閱來源清單的快顯選單選擇「轉換為本機訂閱」！"
+
+#: resources/node.xml.in:49
+msgid "⛔ Account login for '{{ title }}' failed!"
+msgstr "⛔ 帳號「{{ title }}」登入失敗！"
+
+#: resources/node.xml.in:50
+msgid "Please check your credentials!"
+msgstr "請檢查您的帳號與密碼！"
+
+#: resources/node.xml.in:55
+msgid "⚠️ Account login for '{{ title }}' is in progress..."
+msgstr "⚠️ 帳號「{{ title }}」正在登入…"
+
+#: resources/node.xml.in:60
+msgid "⚠️ Account login for '{{ title }}' has not yet started."
+msgstr "⚠️ 帳號「{{ title }}」尚未開始登入。"
+
+#: resources/node.xml.in:68
+msgid "This feed is discontinued. Liferea won't updated it anymore."
+msgstr "此訂閱來源已停止提供服務。Liferea 將不再更新。"
+
+#: resources/node.xml.in:74
+msgid "There was a problem when fetching this subscription!"
+msgstr "擷取此訂閱來源時發生問題！"
+
+#: resources/node.xml.in:79
+msgid "1. Authentication"
+msgstr "1. 身分驗證"
+
+#: resources/node.xml.in:85
+msgid "2. Download"
+msgstr "2. 下載"
+
+#: resources/node.xml.in:91
+msgid "3. Feed Discovery"
+msgstr "3. 尋找訂閱來源"
+
+#: resources/node.xml.in:96
+msgid "4. Parsing"
+msgstr "4. 解析"
+
+#: resources/node.xml.in:101
+msgid "Details:"
+msgstr "詳細資料："
+
+#: resources/node.xml.in:104
+msgid "Authentication failed. Please check the credentials and try again!"
+msgstr "身分驗證失敗。請檢查帳號與密碼後再試一次！"
+
+#: resources/node.xml.in:115
+msgid "There was an error when downloading the feed source:"
+msgstr "下載訂閱來源時發生錯誤："
+
+#: resources/node.xml.in:121
+msgid "There was an error when running the feed filter command:"
+msgstr "執行訂閱來源篩選指令時發生錯誤："
+
+#: resources/node.xml.in:127
+msgid ""
+"The source does not point directly to a feed or a webpage with a link to a "
+"feed!"
+msgstr "此來源既未直接指向訂閱來源，也未指向含有訂閱來源連結的網頁！"
+
+#: resources/node.xml.in:130
+msgid "Sorry, the feed could not be parsed!"
+msgstr "無法解析此訂閱來源！"
+
+#: resources/node.xml.in:132
+msgid "You may want to contact the author/webmaster of the feed about this!"
+msgstr "建議您聯絡此訂閱來源的作者或網站管理員，反映此問題。"
